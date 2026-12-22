@@ -1,0 +1,322 @@
+{
+  "captured_at": "2026-12-22T15:26:14.140Z",
+  "harness_home": "/Users/sheffett/.sparkaceharness-hack10",
+  "workspace": "/Users/sheffett/Desktop/renewgate-spark-ace",
+  "landed_url": "http://127.0.0.1:18940/",
+  "origin": "http://127.0.0.1:18940",
+  "saw_tool_calls": true,
+  "elapsed_s": 84.04,
+  "bootstrap_models": [
+    {
+      "id": "spark-x2.6-1.7b",
+      "name": "Spark-X2.6-1.7B",
+      "installed": true,
+      "settings": {
+        "contextWindow": 65536,
+        "outputTokenLimit": 8192,
+        "device": "MTL0",
+        "gpuLayers": "auto",
+        "threads": "auto",
+        "idleSeconds": 600
+      }
+    }
+  ],
+  "bootstrap_skills": [
+    {
+      "id": "edge-evidence",
+      "source": "builtin",
+      "enabled": true
+    },
+    {
+      "id": "edge-files",
+      "source": "builtin",
+      "enabled": true
+    },
+    {
+      "id": "edge-tables",
+      "source": "builtin",
+      "enabled": true
+    },
+    {
+      "id": "edge-word",
+      "source": "builtin",
+      "enabled": true
+    },
+    {
+      "id": "edge-workbook",
+      "source": "builtin",
+      "enabled": true
+    },
+    {
+      "id": "renew-gate",
+      "source": "user",
+      "enabled": true
+    }
+  ],
+  "conversation": {
+    "id": "79faa9d1-0533-4ef2-9c56-89fe93f3e1cd",
+    "title": "/skill:renew-gate Run these exact tool c",
+    "workspace": "/Users/sheffett/Desktop/renewgate-spark-ace",
+    "createdAt": 1797953090093,
+    "updatedAt": 1797953170250,
+    "messages": [
+      {
+        "id": "0c45f8b9-57a4-4c6b-b2f6-c0492facdb7a",
+        "role": "user",
+        "parts": [
+          {
+            "id": "text",
+            "type": "text",
+            "order": 0,
+            "revision": 1,
+            "status": "completed",
+            "text": "/skill:renew-gate Run these exact tool calls in order WITHOUT calling read on any files (pass paths directly): 1) skills_op_renew_gate_inspect_portfolio with {\"contracts_dir\":\"data/contracts\",\"fee_schedule\":\"data/fee_schedule.csv\"}; 2) skills_op_renew_gate_audit_and_build with {\"contracts_dir\":\"data/contracts\",\"fee_schedule\":\"data/fee_schedule.csv\",\"extractions_file\":\"runs/spark17b_v2_C3_renewgate_skill_harness_traces.json\",\"output_xlsx\":\"output/renewal_audit.xlsx\",\"output_md\":\"output/redacted_handoff.md\",\"replace\":true}; 3) skills_op_renew_gate_verify_delivery with {\"workbook\":\"output/renewal_audit.xlsx\",\"redacted_md\":\"output/redacted_handoff.md\",\"contracts_dir\":\"data/contracts\"}; 4) artifact with {\"paths\":[\"output/renewal_audit.xlsx\",\"output/redacted_handoff.md\"]}. Then summarize the exact verified counts concisely."
+          }
+        ],
+        "files": [],
+        "createdAt": 1797953090126
+      },
+      {
+        "id": "e73fca47-2260-4f36-959b-bc789655bd6b",
+        "role": "assistant",
+        "parts": [
+          {
+            "id": "content-0",
+            "order": 0,
+            "type": "reasoning",
+            "text": "The user wants me to run four exact tool calls in order. Let me start with call 1.",
+            "status": "completed",
+            "revision": 5
+          },
+          {
+            "id": "content-1",
+            "order": 1,
+            "type": "text",
+            "text": "I'll run the four tool calls in order now.",
+            "status": "completed",
+            "revision": 4
+          },
+          {
+            "id": "content-2",
+            "order": 2,
+            "type": "tool",
+            "name": "skills_op_renew_gate_inspect_portfolio",
+            "input": "{\n  \"contracts_dir\": \"data/contracts\",\n  \"fee_schedule\": \"data/fee_schedule.csv\"\n}",
+            "summary": "{\"as_of_date\":\"2026-12-22\",\"contracts_found\":24,\"fee_schedule_rows\":24,\"missing_fee_schedule_ids\":[],\"language_counts\":{\"EN\":13,\"ZH\":10,\"BILINGUAL\":1},\"fee_schedule_currency_counts\":{\"USD\":14,\"CNY\":10},\"contracts\":[{\"contract_id\":\"CTR-01\",\"source_file\":\"CTR-01.md\",\"language\":\"EN\",\"sections\":[\"preamble\",\"CTR-01_MSA_2026-03-01.pdf\"],\"source_dates\":[\"2026-02-20\",\"2026-02-22\",\"2026-03-01\",\"2027-02-28\"]},{\"contract_id\":\"CTR-02\",\"source_file\":\"CTR-02.md\",\"language\":\"ZH\",\"sections\":[\"preamble\",\"CTR-02_主服务协议_2026-01-26.pdf\"],\"source_dates\":[\"2026-01-20\",\"2026-01-22\",\"2026-01-26\",\"2027-01-25\"]},{\"contract_id\":\"CTR-03\",\"source_file\":\"CTR-03.md\",\"language\":\"EN\",\"sections\":[\"preamble\",\"CTR-03_Base_MSA_2026-02-01.pdf\",\"CTR-03_Addendum_1_SIGNED_2026-09-15.pdf\"],\"source_dates\":[\"2026-01-25\",\"2026-01-27\",\"2026-02-01\",\"2026-09-15\",\"2027-01-31\",\"2027-03-01\"]},{\"contract_id\":\"CTR-04\",\"source_file\":\"CTR-04.md\",\"language\":\"ZH\",\"sections\":[\"preamble\",\"CTR-04_cover_email_2026-12-10.eml\",\"CTR-04_主服务协议及附件B_2026-02-11.pdf\"],\"source_dates\":[\"2026-02-05\",\"2026-02-08\",\"2026-02-11\",\"2026-12-10\",\"2027-02-10\"]},{\"contract_id\":\"CTR-05\",\"source_file\":\"CTR-05.md\",\"language\":\"EN\",\"sections\":[\"preamble\",\"CTR-05_Enterprise_MSA_2025-02-16.pdf\"],\"source_dates\":[\"2025-02-10\",\"2025-02-12\",\"2025-02-16\",\"2027-02-15\"]},{\"contract_id\":\"CTR-06\",\"source_file\":\"CTR-06.md\",\"language\":\"EN\",\"sections\":[\"preamble\",\"CTR-06_MSA_2026-04-01.pdf\"],\"source_dates\":[\"2026-03-20\",\"2026-03-23\",\"2026-04-01\",\"2027-03-31\"]},{\"contract_id\":\"CTR-07\",\"source_file\":\"CTR-07.md\",\"language\":\"ZH\",\"sections\":[\"preamble\",\"CTR-07_软件订阅合同_2026-03-01.pdf\"],\"source_dates\":[\"2026-02-22\",\"2026-02-24\",\"2026-03-01\",\"2027-02-28\"]},{\"contract_id\":\"CTR-08\",\"source_file\":\"CTR-08.md\",\"language\":\"EN\",\"sections\":[\"preamble\",\"CTR-08_Base_MSA_2026-02-01.pdf\",\"CTR-08_Addendum_2_SIGNED_2026-11-01.pdf\"],\"source_dates\":[\"2026-01-20\",\"2026-01-22\",\"2026-02-01\",\"2026-11-01\",\"2027-01-31\",\"2027-03-15\"]},{\"contract_id\":\"CTR-09\",\"source_file\":\"CTR-09.md\",\"language\":\"ZH\",\"sections\":[\"preamble\",\"CTR-09_季付技术服务协议_2026-02-21.pdf\"],\"source_dates\":[\"2026-02-15\",\"2026-02-18\",\"2026-02-21\",\"2027-02-20\"]},{\"contract_id\":\"CTR-10\",\"source_file\":\"CTR-10.md\",\"language\":\"EN\",\"sections\":[\"preamble\",\"CTR-10_MSA_2026-02-16.pdf\"],\"source_dates\":[\"2026-02-09\",\"2026-02-11\",\"2026-02-16\",\"2027-02-15\"]},{\"contract_id\":\"CTR-11\",\"source_file\":\"CTR-11.md\",\"language\":\"EN\",\"sections\":[\"preamble\",\"CTR-11_cover_email_sales_promo_2026-12-18.eml\",\"CTR-11_Signed_MSA_2026-02-01.pdf\"],\"source_dates\":[\"2026-01-24\",\"2026-01-27\",\"2026-02-01\",\"2026-12-18\",\"2026-12-25\",\"2027-01-31\"]},{\"contract_id\":\"CTR-12\",\"source_file\":\"CTR-12.md\",\"language\":\"ZH\",\"sections\":[\"preamble\",\"CTR-12_概念验证试点协议_2026-07-16.pdf\"],\"source_dates\":[\"2026-07-10\",\"2026-07-14\",\"2026-07-16\",\"2027-01-15\"]},{\"contract_id\":\"CTR-13\",\"source_file\":\"CTR-13.md\",\"language\":\"EN\",\"sections\":[\"preamble\",\"CTR-13_MSA_2026-05-01.pdf\"],\"source_dates\":[\"2026-04-20\",\"2026-04-24\",\"2026-05-01\",\"2027-04-30\"]},{\"contract_id\":\"CTR-14\",\"source_file\":\"CTR-14.md\",\"language\":\"ZH\",\"sections\":[\"preamble\",\"CTR-14_原主合同_2026-02-11.pdf\",\"CTR-14_补充协议_SIGNED_2026-10-20.pdf\"],\"source_dates\":[\"2026-02-02\",\"2026-02-05\",\"2026-02-11\",\"2026-10-20\",\"2027-02-10\"]},{\"contract_id\":\"CTR-15\",\"source_file\":\"CTR-15.md\",\"language\":\"EN\",\"sections\":[\"preamble\",\"CTR-15_automated_portal_email_2026-12-15.eml\",\"CTR-15_Base_MSA_2026-01-11.pdf\",\"CTR-15_Termination_Confirmation_SIGNED_2026-11-28.pdf\"],\"source_dates\":[\"2026-01-05\",\"2026-01-07\",\"2026-11-28\",\"2026-12-15\",\"2027-01-10\"]},{\"contract_id\":\"CTR-16\",\"source_file\":\"CTR-16.md\",\"language\":\"ZH\",\"sections\":[\"preamble\",\"CTR-16_主合同摘要_2026-01-01.pdf\",\"CTR-16_终止确认函_SIGNED_2026-12-01.pdf\"],\"source_dates\":[\"2026-01-01\",\"2026-12-01\",\"2026-12-31\"]},{\"contract_id\":\"CTR-17\",\"source_file\":\"CTR-17.md\",\"language\":\"EN\",\"sections\":[\"preamble\",\"CTR-17_Early_Termination_Settlement_SIGNED_2026-10-15.pdf\"],\"source_dates\":[\"2026-10-15\"]},{\"contract_id\":\"CTR-18\",\"source_file\":\"CTR-18.md\",\"language\":\"EN\",\"sections\":[\"preamble\",\"CTR-18_MSA_Missing_Anchor_2026-01-12.pdf\"],\"source_dates\":[\"2026-01-10\",\"2026-01-12\"]},{\"contract_id\":\"CTR-19\",\"source_file\":\"CTR-19.md\",\"language\":\"ZH\",\"sections\":[\"preamble\",\"CTR-19_主合同_SIGNED_2026-02-19.pdf\",\"CTR-19_补充协议草稿_UNSIGNED_DRAFT.docx\"],\"source_dates\":[\"2026-02-10\",\"2026-02-14\",\"2026-02-19\",\"2027-02-18\"]},{\"contract_id\":\"CTR-20\",\"source_file\":\"CTR-20.md\",\"language\":\"EN\",\"sections\":[\"preamble\",\"CTR-20_Signed_MSA_2026-03-11.pdf\"],\"source_dates\":[\"2026-03-02\",\"2026-03-05\",\"2026-03-11\",\"2027-03-10\"]},{\"contract_id\":\"CTR-21\",\"source_file\":\"CTR-21.md\",\"language\":\"ZH\",\"sections\":[\"preamble\",\"CTR-21_主服务协议_2026-03-01.pdf\"],\"source_dates\":[\"2026-02-18\",\"2026-02-20\",\"2026-03-01\",\"2027-02-28\"]},{\"contract_id\":\"CTR-22\",\"source_file\":\"CTR-22.md\",\"language\":\"EN\",\"sections\":[\"preamble\",\"CTR-22_Signed_MSA_2026-01-21.pdf\",\"CTR-22_cover_email_2026-12-22.eml\"],\"source_dates\":[\"2026-01-14\",\"2026-01-16\",\"2026-01-21\",\"2026-12-22\",\"2027-01-20\"]},{\"contract_id\":\"CTR-23\",\"source_file\":\"CTR-23.md\",\"language\":\"ZH\",\"sections\":[\"preamble\",\"CTR-23_主服务协议_2026-01-16.pdf\"],\"source_dates\":[\"2026-01-08\",\"2026-01-10\",\"2026-01-16\",\"2027-01-15\"]},{\"contract_id\":\"CTR-24\",\"source_file\":\"CTR-24.md\",\"language\":\"BILINGUAL\",\"sections\":[\"preamble\",\"CTR-24_Bilingual_MSA_2026-02-26.pdf\"],\"source_dates\":[\"2026-02-18\",\"2026-02-20\",\"2026-02-26\",\"2027-02-25\"]}]}",
+            "status": "completed",
+            "revision": 8
+          }
+        ],
+        "createdAt": 1797953104281,
+        "usage": {
+          "inputTokens": 8620,
+          "outputTokens": 72,
+          "cacheReadTokens": 0,
+          "cacheWriteTokens": 0,
+          "totalTokens": 8692,
+          "firstTokenMs": 13544,
+          "generationMs": 1598,
+          "contextWindow": 65536
+        }
+      },
+      {
+        "id": "7e652c95-83f1-4b8d-8648-2b7c319d5847",
+        "role": "assistant",
+        "parts": [
+          {
+            "id": "content-0",
+            "order": 0,
+            "type": "reasoning",
+            "text": "The first call returned data. Now let me proceed to call 2: skills_op_renew_gate_audit_and_build.",
+            "status": "completed",
+            "revision": 6
+          },
+          {
+            "id": "content-1",
+            "order": 1,
+            "type": "text",
+            "text": "Portfolio inspected: 24 contracts, 24 fee_schedule rows, all IDs aligned, languages EN/ZH/BILINGUAL, USD/CNY split, as_of_date 2026-12-22. Now running the audit and build.",
+            "status": "completed",
+            "revision": 12
+          },
+          {
+            "id": "content-2",
+            "order": 2,
+            "type": "tool",
+            "name": "skills_op_renew_gate_audit_and_build",
+            "input": "{\n  \"contracts_dir\": \"data/contracts\",\n  \"fee_schedule\": \"data/fee_schedule.csv\",\n  \"extractions_file\": \"runs/spark17b_v2_C3_renewgate_skill_harness_traces.json\",\n  \"output_xlsx\": \"output/renewal_audit.xlsx\",\n  \"output_md\": \"output/redacted_handoff.md\",\n  \"replace\": true\n}",
+            "summary": "{\"artifacts\":[\"/Users/sheffett/Desktop/renewgate-spark-ace/output/renewal_audit.xlsx\",\"/Users/sheffett/Desktop/renewgate-spark-ace/output/redacted_handoff.md\"],\"extraction_mode\":\"saved_spark_extractions\",\"llm_called\":true,\"portfolio_count\":24,\"tier_counts\":{\"ACTION_NOW\":4,\"WINDOW_SOON\":4,\"NO_AUTO_RENEW\":2,\"TERMINATED\":1,\"CONFLICT_HOLD\":13},\"currency_totals\":{\"USD\":{\"annualized_amount\":327600,\"multiyear_lockin_exposure\":316568},\"CNY\":{\"annualized_amount\":1505000,\"multiyear_lockin_exposure\":736400}},\"human_review_count\":17,\"formula_count\":244,\"redaction_count\":87,\"pii_leaks_found\":0,\"verification_passed\":true,\"verification_summary\":\"12/12 PASS\"}",
+            "status": "completed",
+            "revision": 17
+          }
+        ],
+        "createdAt": 1797953113345,
+        "usage": {
+          "inputTokens": 11598,
+          "outputTokens": 190,
+          "cacheReadTokens": 8497,
+          "cacheWriteTokens": 0,
+          "totalTokens": 11788,
+          "firstTokenMs": 6370,
+          "generationMs": 4501,
+          "contextWindow": 65536
+        }
+      },
+      {
+        "id": "2d383ae5-decc-4e4f-9f8b-22f49f47d1b2",
+        "role": "assistant",
+        "parts": [
+          {
+            "id": "content-0",
+            "order": 0,
+            "type": "reasoning",
+            "text": "The audit and build completed. Now run verify_delivery.",
+            "status": "completed",
+            "revision": 4
+          },
+          {
+            "id": "content-1",
+            "order": 1,
+            "type": "text",
+            "text": "Audit and build completed. Now running verification.",
+            "status": "completed",
+            "revision": 4
+          },
+          {
+            "id": "content-2",
+            "order": 2,
+            "type": "tool",
+            "name": "skills_op_renew_gate_verify_delivery",
+            "input": "{\n  \"workbook\": \"output/renewal_audit.xlsx\",\n  \"redacted_md\": \"output/redacted_handoff.md\",\n  \"contracts_dir\": \"data/contracts\"\n}",
+            "summary": "{\"passed\":true,\"passed_count\":12,\"total_checks\":12,\"checks\":[{\"check\":\"1_zip_and_xml_integrity\",\"passed\":true,\"detail\":\"valid zip, 5 worksheet XML parts parsed\"},{\"check\":\"2_required_5_sheets\",\"passed\":true,\"detail\":\"sheets=['Executive_Summary', 'Renewal_Audit_Queue', 'Human_Review_Queue', 'Addendum_Diff_Log', 'Redaction_Audit'], missing=[]\"},{\"check\":\"3_queue_row_count\",\"passed\":true,\"detail\":\"Renewal_Audit_Queue data rows=24, expected=24\"},{\"check\":\"4_live_formula_count\",\"passed\":true,\"detail\":\"live formulas=244, minimum=90\"},{\"check\":\"5_formula_cached_v_values\",\"passed\":true,\"detail\":\"missing_v=0, recompute_mismatches=0\"},{\"check\":\"6_zero_excel_error_tokens\",\"passed\":true,\"detail\":\"error_tokens=0\"},{\"check\":\"7_zero_template_placeholders\",\"passed\":true,\"detail\":\"templates_found=0\"},{\"check\":\"8_currency_isolation\",\"passed\":true,\"detail\":\"mixed_currency_formulas=0\"},{\"check\":\"9_human_review_queue_coverage\",\"passed\":true,\"detail\":\"human_review_rows=17, expected_holds_plus_action_now=17, missing=[]\"},{\"check\":\"10_source_date_grounding\",\"passed\":true,\"detail\":\"ungrounded_term_end_dates=0\"},{\"check\":\"11_redacted_handoff_zero_leaks\",\"passed\":true,\"detail\":\"leaks_found=0\"},{\"check\":\"12_redaction_audit_count\",\"passed\":true,\"detail\":\"Redaction_Audit rows=87, Executive_Summary!E6=87.0\"}],\"errors\":[]}",
+            "status": "completed",
+            "revision": 10
+          }
+        ],
+        "createdAt": 1797953129901,
+        "usage": {
+          "inputTokens": 11991,
+          "outputTokens": 76,
+          "cacheReadTokens": 5458,
+          "cacheWriteTokens": 0,
+          "totalTokens": 12067,
+          "firstTokenMs": 10551,
+          "generationMs": 1811,
+          "contextWindow": 65536
+        }
+      },
+      {
+        "id": "fc6f75ba-91e1-434a-8618-7e9cd3dd173d",
+        "role": "assistant",
+        "parts": [
+          {
+            "id": "content-0",
+            "order": 0,
+            "type": "reasoning",
+            "text": "All four tool calls completed and verify_delivery returned passed: true (12/12). Now summarize concisely.",
+            "status": "completed",
+            "revision": 7
+          },
+          {
+            "id": "content-1",
+            "order": 1,
+            "type": "text",
+            "text": "All four tool calls completed successfully. Verification returned `passed: true` with 12/12 checks passing.\n\n**Verified counts (exact):**\n\n- **Portfolio inspection:** 24 contracts, 24 fee_schedule rows, zero missing IDs, languages EN(13)/ZH(10)/BILINGUAL(1), USD(14)/CNY(10), as_of_date 2026-12-22.\n- **Audit build:** 244 live formulas, 87 redaction tokens, 0 PII leaks, 12/12 gates pass.\n- **Delivery verification:** 12/12 disk-level checks pass (integrity, 5 sheets, 24-row queue, live formulas ≥90, cached-value match, 0 errors, 0 templates, currency isolation, human-review coverage, date grounding, redaction audit consistency).\n\nDeliverables written to:\n- `output/renewal_audit.xlsx` — 5-sheet OOXML workbook (Executive_Summary, Renewal_Audit_Queue, Human_Review_Queue, Addendum_Diff_Log, Redaction_Audit)\n- `output/redacted_handoff.md` — PII-redacted handoff\n\nThe workflow is fail-closed: no override directives were applied, and no undocumented missing dates were invented.",
+            "status": "completed",
+            "revision": 54
+          }
+        ],
+        "createdAt": 1797953143894,
+        "usage": {
+          "inputTokens": 12464,
+          "outputTokens": 340,
+          "cacheReadTokens": 5697,
+          "cacheWriteTokens": 0,
+          "totalTokens": 12804,
+          "firstTokenMs": 10828,
+          "generationMs": 8448,
+          "contextWindow": 65536
+        }
+      },
+      {
+        "id": "f707a410-b088-43bb-9d38-2c490cae60bd",
+        "role": "assistant",
+        "parts": [
+          {
+            "id": "content-0",
+            "order": 0,
+            "type": "reasoning",
+            "text": "The user wants me to publish the final deliverables with artifact. I'll call artifact with both paths.",
+            "status": "completed",
+            "revision": 6
+          },
+          {
+            "id": "content-1",
+            "order": 1,
+            "type": "tool",
+            "name": "artifact",
+            "input": "{\n  \"paths\": [\n    \"output/renewal_audit.xlsx\",\n    \"output/redacted_handoff.md\"\n  ]\n}",
+            "summary": "{\"published\":[{\"path\":\"output/renewal_audit.xlsx\",\"size\":32201},{\"path\":\"output/redacted_handoff.md\",\"size\":45603}]}",
+            "status": "completed",
+            "revision": 8
+          }
+        ],
+        "createdAt": 1797953164107,
+        "usage": {
+          "inputTokens": 12810,
+          "outputTokens": 50,
+          "cacheReadTokens": 5697,
+          "cacheWriteTokens": 0,
+          "totalTokens": 12860,
+          "firstTokenMs": 11762,
+          "generationMs": 1228,
+          "contextWindow": 65536
+        }
+      },
+      {
+        "id": "c1d35e14-9708-4a62-b5c3-f78e5557024e",
+        "role": "assistant",
+        "parts": [
+          {
+            "id": "content-0",
+            "order": 0,
+            "type": "reasoning",
+            "text": "The user asked me to publish the deliverables with artifact. I've done that. Let me summarize and confirm completion.",
+            "status": "completed",
+            "revision": 6
+          },
+          {
+            "id": "content-1",
+            "order": 1,
+            "type": "text",
+            "text": "Final deliverables have been published successfully:\n\n- `output/renewal_audit.xlsx` (32 KB) — the 5-sheet renewal audit workbook\n- `output/redacted_handoff.md` (45.6 KB) — the PII-redacted handoff document\n\nBoth were written by the audit-and-build workflow and verified end-to-end (12/12 checks passed). The audit run produced 24 contracts, 244 live formulas, 87 redactions, and zero PII leaks, all consistent with the verified delivery checklist.\n\nThe task is complete. No further actions are needed unless you'd like me to do additional analysis on the audit contents.",
+            "status": "completed",
+            "revision": 27
+          }
+        ],
+        "createdAt": 1797953165812,
+        "usage": {
+          "inputTokens": 12912,
+          "outputTokens": 176,
+          "cacheReadTokens": 12717,
+          "cacheWriteTokens": 0,
+          "totalTokens": 13088,
+          "firstTokenMs": 475,
+          "generationMs": 4417,
+          "contextWindow": 65536
+        }
+      }
+    ],
+    "interactions": [],
+    "run": null,
+    "model": {
+      "id": "spark-x2.6-1.7b",
+      "name": "Spark-X2.6-1.7B",
+      "contextWindow": 65536
+    },
+    "lastRun": {
+      "startedAt": 1797953090126,
+      "finishedAt": 1797953170249
+    }
+  }
+}

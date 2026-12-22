@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "script": "scripts/renew_gate.py",
+  "operations": {
+    "inspect_portfolio": {
+      "description": "Inspect a contract portfolio directory and fee_schedule.csv to count contracts, languages, currencies, and section headers without modifying files.",
+      "function": "inspect_portfolio",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "contracts_dir": {
+            "type": "string",
+            "minLength": 1,
+            "default": "data/contracts",
+            "description": "Directory containing contract .md or .txt files."
+          },
+          "fee_schedule": {
+            "type": "string",
+            "minLength": 1,
+            "default": "data/fee_schedule.csv",
+            "description": "Path to fee_schedule.csv."
+          },
+          "as_of_date": {
+            "type": "string",
+            "minLength": 10,
+            "default": "2026-12-22",
+            "description": "Audit reference date in YYYY-MM-DD format."
+          }
+        },
+        "required": ["contracts_dir", "fee_schedule"],
+        "additionalProperties": false
+      },
+      "args": [
+        {"read": "path", "parameter": "contracts_dir"},
+        {"read": "path", "parameter": "fee_schedule"}
+      ],
+      "kwargs": {
+        "as_of_date": {"parameter": "as_of_date", "default": "2026-12-22"}
+      },
+      "reads": ["contracts_dir", "fee_schedule"],
+      "writes": [],
+      "dependencies": [],
+      "tool": "op_renew_gate_inspect_portfolio"
+    },
+    "audit_and_build": {
+      "description": "Run RenewGate fail-closed contract auditing (optionally via local loopback Spark endpoint or saved Spark extraction JSON), redact PII to Markdown, and write a 5-sheet OOXML <v>-cached Excel workbook.",
+      "function": "audit_and_build",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "contracts_dir": {
+            "type": "string",
+            "minLength": 1,
+            "default": "data/contracts",
+            "description": "Directory containing contract .md or .txt packets."
+          },
+          "fee_schedule": {
+            "type": "string",
+            "minLength": 1,
+            "default": "data/fee_schedule.csv",
+            "description": "Path to fee_schedule.csv for cross-document fee reconciliation."
+          },
+          "output_xlsx": {
+            "type": "string",
+            "minLength": 1,
+            "default": "output/renewal_audit.xlsx",
+            "suffix": ".xlsx",
+            "description": "Output Excel workbook path (.xlsx)."
+          },
+          "output_md": {
+            "type": "string",
+            "minLength": 1,
+            "default": "output/redacted_handoff.md",
+            "suffix": ".md",
+            "description": "Output PII-redacted Markdown handoff path (.md)."
+          },
+          "as_of_date": {
+            "type": "string",
+            "minLength": 10,
+            "default": "2026-12-22",
+            "description": "Audit reference date in YYYY-MM-DD format."
+          },
+          "endpoint_url": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Optional local loopback OpenAI-compatible Spark endpoint URL (127.0.0.1/localhost)."
+          },
+          "extractions_file": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Optional saved local Spark extraction JSON file to validate and compile."
+          },
+          "enable_thinking": {
+            "type": "boolean",
+            "default": false,
+            "description": "Whether to set chat_template_kwargs.enable_thinking when calling endpoint_url."
+          },
+          "model_name": {
+            "type": "string",
+            "minLength": 1,
+            "default": "Spark-X2.6-1.7B",
+            "description": "Model label recorded in run metadata."
+          },
+          "replace": {
+            "type": "boolean",
+            "default": false,
+            "description": "Set true to overwrite existing output files predating this run."
+          }
+        },
+        "required": ["contracts_dir", "fee_schedule"],
+        "additionalProperties": false
+      },
+      "args": [
+        {"read": "path", "parameter": "contracts_dir"},
+        {"read": "path", "parameter": "fee_schedule"},
+        {"read": "cwd", "parameter": "contracts_dir"}
+      ],
+      "kwargs": {
+        "output_xlsx": {"parameter": "output_xlsx", "default": "output/renewal_audit.xlsx"},
+        "output_md": {"parameter": "output_md", "default": "output/redacted_handoff.md"},
+        "as_of_date": {"parameter": "as_of_date", "default": "2026-12-22"},
+        "endpoint_url": {"parameter": "endpoint_url"},
+        "extractions_file": {"parameter": "extractions_file"},
+        "enable_thinking": {"parameter": "enable_thinking", "default": false},
+        "model_name": {"parameter": "model_name", "default": "Spark-X2.6-1.7B"},
+        "replace_existing": {"parameter": "replace", "default": false}
+      },
+      "reads": ["contracts_dir", "fee_schedule", "extractions_file"],
+      "writes": ["output_xlsx", "output_md"],
+      "dependencies": [],
+      "summary_fields": [
+        "extraction_mode",
+        "llm_called",
+        "portfolio_count",
+        "tier_counts",
+        "currency_totals",
+        "human_review_count",
+        "formula_count",
+        "redaction_count",
+        "pii_leaks_found",
+        "verification_passed",
+        "verification_summary"
+      ],
+      "tool": "op_renew_gate_audit_and_build"
+    },
+    "verify_delivery": {
+      "description": "Run 12 independent disk-level assertions against output/renewal_audit.xlsx, output/redacted_handoff.md, and source contracts.",
+      "function": "verify_delivery_op",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "workbook": {
+            "type": "string",
+            "minLength": 1,
+            "default": "output/renewal_audit.xlsx",
+            "description": "Workbook path (.xlsx)."
+          },
+          "redacted_md": {
+            "type": "string",
+            "minLength": 1,
+            "default": "output/redacted_handoff.md",
+            "description": "Redacted handoff Markdown path (.md)."
+          },
+          "contracts_dir": {
+            "type": "string",
+            "minLength": 1,
+            "default": "data/contracts",
+            "description": "Directory containing source contract files."
+          },
+          "as_of_date": {
+            "type": "string",
+            "minLength": 10,
+            "default": "2026-12-22",
+            "description": "Audit reference date in YYYY-MM-DD format."
+          },
+          "expected_rows": {
+            "type": "integer",
+            "minimum": 1,
+            "default": 24,
+            "description": "Expected data rows in Renewal_Audit_Queue."
+          },
+          "min_formulas": {
+            "type": "integer",
+            "minimum": 1,
+            "default": 90,
+            "description": "Minimum live formula cell count."
+          }
+        },
+        "required": ["workbook", "redacted_md", "contracts_dir"],
+        "additionalProperties": false
+      },
+      "args": [
+        {"read": "path", "parameter": "workbook"},
+        {"read": "path", "parameter": "redacted_md"},
+        {"read": "path", "parameter": "contracts_dir"}
+      ],
+      "kwargs": {
+        "as_of_date": {"parameter": "as_of_date", "default": "2026-12-22"},
+        "expected_rows": {"parameter": "expected_rows", "default": 24},
+        "min_formulas": {"parameter": "min_formulas", "default": 90}
+      },
+      "reads": ["workbook", "redacted_md", "contracts_dir"],
+      "writes": [],
+      "dependencies": [],
+      "tool": "op_renew_gate_verify_delivery"
+    }
+  }
+}

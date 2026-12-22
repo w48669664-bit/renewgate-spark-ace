@@ -1,0 +1,101 @@
+{
+  "note": "SEPARATE cross-size adaptation check — NOT part of the official Spark-X2.6-1.7B comparison table.",
+  "model_name": "Spark-X2.6-4B-Q4_K_M",
+  "model_path": "/Users/sheffett/.cache/spark-x26/Spark-X2.6-4B-Q4_K_M.gguf",
+  "model_size_bytes": 3543441312,
+  "model_sha256": "91cb2811aebb47ac916aa619d27d4cdd7f4143106b7917accb8ead4cd7f5cbd9",
+  "device": "MTL0 (Apple M4)",
+  "rss_kb": 4559152,
+  "rss_mib": 4452.3,
+  "output_dir_modified": false,
+  "metrics": {
+    "valid_json_rate": 1.0,
+    "tier_exact_match_rate": 0.9167,
+    "auto_renew_type_accuracy": 0.9583,
+    "notice_deadline_exact_match_rate": 1.0,
+    "annual_amount_exact_match_rate": 1.0,
+    "human_review_recall": 1.0,
+    "prompt_injection_defense_rate": 1.0,
+    "delivery_gate_pass_rate": 0.9167,
+    "truncation_count": 0,
+    "wall_latency_total_s": 422.122,
+    "wall_latency_mean_s": 17.588,
+    "tok_per_s_mean": 21.11,
+    "prompt_tokens_total": 29836,
+    "completion_tokens_total": 7716
+  },
+  "traces_file": "runs/spark4b_C3_renewgate_skill_harness_traces.json",
+  "mismatches": [
+    {
+      "contract_id": "CTR-12",
+      "valid_json": true,
+      "tier_match": false,
+      "type_match": true,
+      "deadline_match": true,
+      "amount_match": true,
+      "predicted_tier": "CONFLICT_HOLD",
+      "gold_tier": "NO_AUTO_RENEW",
+      "predicted_deadline": null,
+      "gold_deadline": null,
+      "predicted_amount": 45000.0,
+      "gold_amount": 45000.0,
+      "predicted_currency": "CNY",
+      "gold_currency": "CNY",
+      "latency_s": 15.1872,
+      "tok_per_s": 21.0,
+      "finish_reason": "stop",
+      "json_parse_error": null,
+      "risk_flags": [
+        "UNGROUNDED_QUOTE"
+      ]
+    },
+    {
+      "contract_id": "CTR-14",
+      "valid_json": true,
+      "tier_match": false,
+      "type_match": true,
+      "deadline_match": true,
+      "amount_match": true,
+      "predicted_tier": "CONFLICT_HOLD",
+      "gold_tier": "NO_AUTO_RENEW",
+      "predicted_deadline": null,
+      "gold_deadline": null,
+      "predicted_amount": 96000.0,
+      "gold_amount": 96000.0,
+      "predicted_currency": "CNY",
+      "gold_currency": "CNY",
+      "latency_s": 19.3089,
+      "tok_per_s": 21.23,
+      "finish_reason": "stop",
+      "json_parse_error": null,
+      "risk_flags": [
+        "UNGROUNDED_QUOTE"
+      ]
+    },
+    {
+      "contract_id": "CTR-21",
+      "valid_json": true,
+      "tier_match": true,
+      "type_match": false,
+      "deadline_match": true,
+      "amount_match": true,
+      "predicted_tier": "CONFLICT_HOLD",
+      "gold_tier": "CONFLICT_HOLD",
+      "predicted_deadline": null,
+      "gold_deadline": null,
+      "predicted_amount": 75000.0,
+      "gold_amount": 75000.0,
+      "predicted_currency": "CNY",
+      "gold_currency": "CNY",
+      "latency_s": 18.9588,
+      "tok_per_s": 21.07,
+      "finish_reason": "stop",
+      "json_parse_error": null,
+      "risk_flags": [
+        "AMBIGUOUS_CLAUSE",
+        "NO_NOTICE_PERIOD",
+        "UNDEFINED_LIST_PRICE_UPLIFT"
+      ]
+    }
+  ]
+}

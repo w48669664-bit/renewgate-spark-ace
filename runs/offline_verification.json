@@ -1,0 +1,31 @@
+{
+  "verified_at": "2026-12-22",
+  "sparkaceharness_skip_runtime_fetch": true,
+  "proxies_cleared_during_runs": true,
+  "model_endpoint_policy": {
+    "benchmark_v2_endpoint": "http://127.0.0.1:18931/v1/chat/completions",
+    "web_ui_landed_url": "http://127.0.0.1:18940/",
+    "loopback_accepted": true,
+    "non_loopback_blocked_by_engine": true
+  },
+  "socket_captures": {
+    "spark17b_v1_listen": "COMMAND     PID     USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME\nllama-ser 73330 sheffett    3u  IPv4 0x585db9ed2df0965a      0t0  TCP 127.0.0.1:18930 (LISTEN)",
+    "spark17b_v1_loopback_only": true,
+    "spark17b_v2_listen": "COMMAND     PID     USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME\nllama-ser 81338 sheffett    3u  IPv4 0x6ada386414c402e9      0t0  TCP 127.0.0.1:18931 (LISTEN)",
+    "spark17b_v2_loopback_only": true
+  },
+  "artifacts_verified_after_e2e_turn": {
+    "workbook": "output/renewal_audit.xlsx",
+    "redacted_handoff": "output/redacted_handoff.md",
+    "verifier_passed": true,
+    "delivery_gate_node_tests": "7/7 PASS"
+  },
+  "sparkaceharness_e2e_tools": [
+    "skills_op_renew_gate_inspect_portfolio",
+    "skills_op_renew_gate_audit_and_build",
+    "skills_op_renew_gate_verify_delivery",
+    "artifact"
+  ],
+  "token_leak_count_in_e2e_trace": 0,
+  "notes": "All inference, skill execution, OOXML workbook generation, PII redaction, and independent verification execute strictly over 127.0.0.1 loopback with local GGUF weights and zero external API calls."
+}

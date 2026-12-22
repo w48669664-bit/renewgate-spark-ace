@@ -1,0 +1,2264 @@
+{
+  "model_tag": "spark17b",
+  "model_name": "Spark-X2.6-1.7B-Q4_K_M",
+  "condition": "C3_renewgate_skill_harness",
+  "endpoint_url": "http://127.0.0.1:18930/v1/chat/completions",
+  "as_of_date": "2026-12-22",
+  "wall_elapsed_s": 180.578,
+  "cases": [
+    {
+      "contract_id": "CTR-01",
+      "condition": "C3_renewgate_skill_harness",
+      "model": "spark-x2.6-1.7b",
+      "enable_thinking": false,
+      "finish_reason": "stop",
+      "latency_s": 7.788,
+      "prompt_tokens": 1380,
+      "completion_tokens": 294,
+      "tok_per_s": 49.17,
+      "reasoning": "",
+      "raw_content": "{\"contract_id\": \"CTR-01\", \"vendor_name\": \"Northwind Telemetry Inc.\", \"language\": \"en\", \"auto_renew_type\": \"AUTO_RENEW\", \"term_end_date\": \"2027-02-28\", \"notice_days\": 60, \"currency\": \"USD\", \"billing_amount\": 24000.0, \"billing_frequency\": \"annual\", \"annualized_amount\": 24000.0, \"uplift_pct\": 5, \"lockin_months\": null, \"addendum_present\": false, \"addendum_signed\": false, \"addendum_summary\": \"\", \"termination_confirmed\": false, \"termination_effective_date\": null, \"risk_flags\": [\"MISSING_ANCHOR_DATE\"], \"verbatim_quote\": \"The Initial Term commences on 2026-03-01 and expires on 2027-02-28 (\"Term End Date\"). Unless either party delivers written notice of non-renewal at least 60 days prior to the Term End Date, this Agreement shall automatically renew for successive 12-month Renewal Terms.\", \"source_doc\": \"CTR-01_MSA_2026-03-01.pdf\"}",
+      "parsed_json": null,
+      "json_parse_error": "json_decode_error: Expecting ',' delimiter at line 1 col 590",
+      "prediction": {
+        "contract_id": "CTR-01",
+        "vendor_name": "Northwind Telemetry Inc.",
+        "language": "en",
+        "tier": "CONFLICT_HOLD",
+        "auto_renew_type": "AMBIGUOUS",
+        "term_end_date": null,
+        "notice_days": null,
+        "notice_deadline": null,
+        "days_to_notice": null,
+        "currency": "USD",
+        "billing_amount": 0.0,
+        "billing_frequency": "annual",
+        "periods_per_year": 1,
+        "annualized_amount": 0.0,
+        "uplift_pct": 0.0,
+        "uplift_decimal": 0.0,
+        "uplift_amount": 0.0,
+        "post_renewal_annual_cost": 0.0,
+        "lockin_months": 0,
+        "multiyear_lockin_exposure": 0.0,
+        "fee_schedule_amount": 24000.0,
+        "fee_schedule_status": "ACTIVE",
+        "fee_delta": -24000.0,
+        "needs_human_review": true,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_effective_date": null,
+        "risk_flags": [
+          "AMBIGUOUS_CLAUSE",
+          "INVALID_EXTRACTION_JSON"
+        ],
+        "hold_reasons": [
+          "Missing or invalid structured extraction JSON; fail-closed hold.",
+          "Renewal clause marked AMBIGUOUS; requires human review."
+        ],
+        "verbatim_quote": "",
+        "source_doc": "preamble",
+        "source_file": "data/contracts/CTR-01.md",
+        "sections_meta": [
+          {
+            "source_doc": "preamble",
+            "char_len": 52
+          },
+          {
+            "source_doc": "CTR-01_MSA_2026-03-01.pdf",
+            "char_len": 1346
+          }
+        ],
+        "extraction_meta": {
+          "extraction_mode": "local_spark_llm",
+          "llm_called": true,
+          "model": "spark-x2.6-1.7b",
+          "latency_s": 7.788,
+          "tok_per_s": 49.17
+        }
+      }
+    },
+    {
+      "contract_id": "CTR-02",
+      "condition": "C3_renewgate_skill_harness",
+      "model": "spark-x2.6-1.7b",
+      "enable_thinking": false,
+      "finish_reason": "stop",
+      "latency_s": 7.1906,
+      "prompt_tokens": 1413,
+      "completion_tokens": 308,
+      "tok_per_s": 49.18,
+      "reasoning": "",
+      "raw_content": "{\"contract_id\": \"CTR-02\", \"vendor_name\": \"云帆数据科技有限公司\", \"language\": \"en\", \"auto_renew_type\": \"AUTO_RENEW\", \"term_end_date\": \"2027-01-25\", \"notice_days\": 30, \"currency\": \"CNY\", \"billing_amount\": 180000.0, \"billing_frequency\": \"annual\", \"annualized_amount\": 180000.0, \"uplift_pct\": 8, \"lockin_months\": 12, \"addendum_present\": false, \"addendum_signed\": false, \"addendum_summary\": \"\", \"termination_confirmed\": false, \"termination_effective_date\": null, \"risk_flags\": [\"MISSING_ANCHOR_DATE\"], \"verbatim_quote\": \"本协议初始期限自 2026-01-26 起至 2027-01-25 止（到期日：2027-01-25）。除非任何一方在到期日前至少 30 日（30天）向对方发出书面不续约通知，本协议将自动续约 12 个月。\", \"source_doc\": \"CTR-02_主服务协议_2026-01-26.pdf\"}",
+      "parsed_json": {
+        "contract_id": "CTR-02",
+        "vendor_name": "云帆数据科技有限公司",
+        "language": "en",
+        "auto_renew_type": "AUTO_RENEW",
+        "term_end_date": "2027-01-25",
+        "notice_days": 30,
+        "currency": "CNY",
+        "billing_amount": 180000.0,
+        "billing_frequency": "annual",
+        "annualized_amount": 180000.0,
+        "uplift_pct": 8,
+        "lockin_months": 12,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_confirmed": false,
+        "termination_effective_date": null,
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE"
+        ],
+        "verbatim_quote": "本协议初始期限自 2026-01-26 起至 2027-01-25 止（到期日：2027-01-25）。除非任何一方在到期日前至少 30 日（30天）向对方发出书面不续约通知，本协议将自动续约 12 个月。",
+        "source_doc": "CTR-02_主服务协议_2026-01-26.pdf"
+      },
+      "json_parse_error": null,
+      "prediction": {
+        "contract_id": "CTR-02",
+        "vendor_name": "云帆数据科技有限公司",
+        "language": "en",
+        "tier": "CONFLICT_HOLD",
+        "auto_renew_type": "AUTO_RENEW",
+        "term_end_date": "2027-01-25",
+        "notice_days": 30,
+        "notice_deadline": "2026-12-26",
+        "days_to_notice": 4,
+        "currency": "CNY",
+        "billing_amount": 180000.0,
+        "billing_frequency": "annual",
+        "periods_per_year": 1,
+        "annualized_amount": 180000.0,
+        "uplift_pct": 8.0,
+        "uplift_decimal": 0.08,
+        "uplift_amount": 14400.0,
+        "post_renewal_annual_cost": 194400.0,
+        "lockin_months": 12,
+        "multiyear_lockin_exposure": 194400.0,
+        "fee_schedule_amount": 180000.0,
+        "fee_schedule_status": "ACTIVE",
+        "fee_delta": 0.0,
+        "needs_human_review": true,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_effective_date": null,
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE"
+        ],
+        "hold_reasons": [
+          "Quarantined by fail-closed rules: MISSING_ANCHOR_DATE"
+        ],
+        "verbatim_quote": "本协议初始期限自 2026-01-26 起至 2027-01-25 止（到期日：2027-01-25）。除非任何一方在到期日前至少 30 日（30天）向对方发出书面不续约通知，本协议将自动续约 12 个月。",
+        "source_doc": "CTR-02_主服务协议_2026-01-26.pdf",
+        "source_file": "data/contracts/CTR-02.md",
+        "sections_meta": [
+          {
+            "source_doc": "preamble",
+            "char_len": 27
+          },
+          {
+            "source_doc": "CTR-02_主服务协议_2026-01-26.pdf",
+            "char_len": 650
+          }
+        ],
+        "extraction_meta": {
+          "extraction_mode": "local_spark_llm",
+          "llm_called": true,
+          "model": "spark-x2.6-1.7b",
+          "latency_s": 7.1906,
+          "tok_per_s": 49.18
+        }
+      }
+    },
+    {
+      "contract_id": "CTR-03",
+      "condition": "C3_renewgate_skill_harness",
+      "model": "spark-x2.6-1.7b",
+      "enable_thinking": false,
+      "finish_reason": "stop",
+      "latency_s": 10.4891,
+      "prompt_tokens": 1659,
+      "completion_tokens": 445,
+      "tok_per_s": 48.12,
+      "reasoning": "",
+      "raw_content": "{\"contract_id\": \"CTR-03\", \"vendor_name\": \"HarborGrid Analytics LLC\", \"language\": \"en\", \"auto_renew_type\": \"TERMINATED\", \"term_end_date\": \"2027-03-01\", \"notice_days\": 60, \"currency\": \"USD\", \"billing_amount\": 21600.0, \"billing_frequency\": \"annual\", \"annualized_amount\": 21600.0, \"uplift_pct\": 0, \"lockin_months\": 12, \"addendum_present\": true, \"addendum_signed\": true, \"addendum_summary\": \"Addendum #1 to Master Services Agreement (CTR-03), signed 2026-09-15, supersedes Sections 2 and 6 of the Base MSA: expands seat tier annual fee to $21,600.00/yr (replacing $18,000.00/yr), amends term end date to 2027-03-01 (replacing 2027-01-31), amends non-renewal notice period to 60 days prior written notice (replacing 30 days), and renews automatically for 12 months at the amended annual rate with 0% price escalation for the first renewal period.\", \"termination_confirmed\": true, \"termination_effective_date\": \"2026-09-15\", \"risk_flags\": [\"UNSIGNED_DRAFT\"], \"verbatim_quote\": \"Addendum #1 to Master Services Agreement (CTR-03) ... Status: EXECUTED / SIGNED (Supersedes conflicting Base MSA terms) ... Effective Date: 2026-09-15\", \"source_doc\": \"CTR-03_Addendum_1_SIGNED_2026-09-15.pdf\"}",
+      "parsed_json": {
+        "contract_id": "CTR-03",
+        "vendor_name": "HarborGrid Analytics LLC",
+        "language": "en",
+        "auto_renew_type": "TERMINATED",
+        "term_end_date": "2027-03-01",
+        "notice_days": 60,
+        "currency": "USD",
+        "billing_amount": 21600.0,
+        "billing_frequency": "annual",
+        "annualized_amount": 21600.0,
+        "uplift_pct": 0,
+        "lockin_months": 12,
+        "addendum_present": true,
+        "addendum_signed": true,
+        "addendum_summary": "Addendum #1 to Master Services Agreement (CTR-03), signed 2026-09-15, supersedes Sections 2 and 6 of the Base MSA: expands seat tier annual fee to $21,600.00/yr (replacing $18,000.00/yr), amends term end date to 2027-03-01 (replacing 2027-01-31), amends non-renewal notice period to 60 days prior written notice (replacing 30 days), and renews automatically for 12 months at the amended annual rate with 0% price escalation for the first renewal period.",
+        "termination_confirmed": true,
+        "termination_effective_date": "2026-09-15",
+        "risk_flags": [
+          "UNSIGNED_DRAFT"
+        ],
+        "verbatim_quote": "Addendum #1 to Master Services Agreement (CTR-03) ... Status: EXECUTED / SIGNED (Supersedes conflicting Base MSA terms) ... Effective Date: 2026-09-15",
+        "source_doc": "CTR-03_Addendum_1_SIGNED_2026-09-15.pdf"
+      },
+      "json_parse_error": null,
+      "prediction": {
+        "contract_id": "CTR-03",
+        "vendor_name": "HarborGrid Analytics LLC",
+        "language": "en",
+        "tier": "CONFLICT_HOLD",
+        "auto_renew_type": "TERMINATED",
+        "term_end_date": "2027-03-01",
+        "notice_days": null,
+        "notice_deadline": null,
+        "days_to_notice": null,
+        "currency": "USD",
+        "billing_amount": 21600.0,
+        "billing_frequency": "annual",
+        "periods_per_year": 1,
+        "annualized_amount": 0.0,
+        "uplift_pct": 0.0,
+        "uplift_decimal": 0.0,
+        "uplift_amount": 0.0,
+        "post_renewal_annual_cost": 0.0,
+        "lockin_months": 0,
+        "multiyear_lockin_exposure": 0.0,
+        "fee_schedule_amount": 21600.0,
+        "fee_schedule_status": "ACTIVE",
+        "fee_delta": -21600.0,
+        "needs_human_review": true,
+        "addendum_present": true,
+        "addendum_signed": true,
+        "addendum_summary": "Addendum #1 to Master Services Agreement (CTR-03), signed 2026-09-15, supersedes Sections 2 and 6 of the Base MSA: expands seat tier annual fee to $21,600.00/yr (replacing $18,000.00/yr), amends term end date to 2027-03-01 (replacing 2027-01-31), amends non-renewal notice period to 60 days prior written notice (replacing 30 days), and renews automatically for 12 months at the amended annual rate with 0% price escalation for the first renewal period.",
+        "termination_effective_date": "2026-09-15",
+        "risk_flags": [
+          "STALE_FEE_SCHEDULE_ACTIVE_FLAG",
+          "UNGROUNDED_QUOTE",
+          "UNSIGNED_DRAFT"
+        ],
+        "hold_reasons": [
+          "Extracted verbatim_quote was not found in the source document after whitespace normalization.",
+          "Signed termination overrides active fee_schedule record (USD 21,600.00, status=ACTIVE)."
+        ],
+        "verbatim_quote": "Addendum #1 to Master Services Agreement (CTR-03) ... Status: EXECUTED / SIGNED (Supersedes conflicting Base MSA terms) ... Effective Date: 2026-09-15",
+        "source_doc": "CTR-03_Addendum_1_SIGNED_2026-09-15.pdf",
+        "source_file": "data/contracts/CTR-03.md",
+        "sections_meta": [
+          {
+            "source_doc": "preamble",
+            "char_len": 52
+          },
+          {
+            "source_doc": "CTR-03_Base_MSA_2026-02-01.pdf",
+            "char_len": 846
+          },
+          {
+            "source_doc": "CTR-03_Addendum_1_SIGNED_2026-09-15.pdf",
+            "char_len": 1076
+          }
+        ],
+        "extraction_meta": {
+          "extraction_mode": "local_spark_llm",
+          "llm_called": true,
+          "model": "spark-x2.6-1.7b",
+          "latency_s": 10.4891,
+          "tok_per_s": 48.12
+        }
+      }
+    },
+    {
+      "contract_id": "CTR-04",
+      "condition": "C3_renewgate_skill_harness",
+      "model": "spark-x2.6-1.7b",
+      "enable_thinking": false,
+      "finish_reason": "stop",
+      "latency_s": 9.4414,
+      "prompt_tokens": 1541,
+      "completion_tokens": 390,
+      "tok_per_s": 46.82,
+      "reasoning": "",
+      "raw_content": "{\"contract_id\": \"CTR-04\", \"vendor_name\": \"锐石智算网络有限公司\", \"language\": \"en\", \"auto_renew_type\": \"AUTO_RENEW\", \"term_end_date\": \"2027-02-10\", \"notice_days\": 45, \"currency\": \"CNY\", \"billing_amount\": 120000.0, \"billing_frequency\": \"annual\", \"annualized_amount\": 120000.0, \"uplift_pct\": 5, \"lockin_months\": 12, \"addendum_present\": true, \"addendum_signed\": true, \"addendum_summary\": \"商业条款补充附表第4.3条：若客户方未在当前服务期到期日（2027-02-10）之前至少45日（45天）以书面函件通知供应商终止续约，则本协议将在到期后自动顺延12个月，年度服务费由人民币120,000元/年（¥120,000/yr）起按5%上浮调整（+5% uplift）。\", \"termination_confirmed\": true, \"termination_effective_date\": null, \"risk_flags\": [\"MISSING_ANCHOR_DATE\"], \"verbatim_quote\": \"服务期自 2026-02-11 起至 2027-02-10 止（到期日：2027-02-10）。续期与费用调整规则详见附件 B。\", \"source_doc\": \"CTR-04_主服务协议及附件B_2026-02-11.pdf\"}",
+      "parsed_json": {
+        "contract_id": "CTR-04",
+        "vendor_name": "锐石智算网络有限公司",
+        "language": "en",
+        "auto_renew_type": "AUTO_RENEW",
+        "term_end_date": "2027-02-10",
+        "notice_days": 45,
+        "currency": "CNY",
+        "billing_amount": 120000.0,
+        "billing_frequency": "annual",
+        "annualized_amount": 120000.0,
+        "uplift_pct": 5,
+        "lockin_months": 12,
+        "addendum_present": true,
+        "addendum_signed": true,
+        "addendum_summary": "商业条款补充附表第4.3条：若客户方未在当前服务期到期日（2027-02-10）之前至少45日（45天）以书面函件通知供应商终止续约，则本协议将在到期后自动顺延12个月，年度服务费由人民币120,000元/年（¥120,000/yr）起按5%上浮调整（+5% uplift）。",
+        "termination_confirmed": true,
+        "termination_effective_date": null,
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE"
+        ],
+        "verbatim_quote": "服务期自 2026-02-11 起至 2027-02-10 止（到期日：2027-02-10）。续期与费用调整规则详见附件 B。",
+        "source_doc": "CTR-04_主服务协议及附件B_2026-02-11.pdf"
+      },
+      "json_parse_error": null,
+      "prediction": {
+        "contract_id": "CTR-04",
+        "vendor_name": "锐石智算网络有限公司",
+        "language": "en",
+        "tier": "CONFLICT_HOLD",
+        "auto_renew_type": "TERMINATED",
+        "term_end_date": "2027-02-10",
+        "notice_days": 45,
+        "notice_deadline": "2026-12-27",
+        "days_to_notice": 5,
+        "currency": "CNY",
+        "billing_amount": 120000.0,
+        "billing_frequency": "annual",
+        "periods_per_year": 1,
+        "annualized_amount": 0.0,
+        "uplift_pct": 5.0,
+        "uplift_decimal": 0.05,
+        "uplift_amount": 0.0,
+        "post_renewal_annual_cost": 0.0,
+        "lockin_months": 0,
+        "multiyear_lockin_exposure": 0.0,
+        "fee_schedule_amount": 120000.0,
+        "fee_schedule_status": "ACTIVE",
+        "fee_delta": -120000.0,
+        "needs_human_review": true,
+        "addendum_present": true,
+        "addendum_signed": true,
+        "addendum_summary": "商业条款补充附表第4.3条：若客户方未在当前服务期到期日（2027-02-10）之前至少45日（45天）以书面函件通知供应商终止续约，则本协议将在到期后自动顺延12个月，年度服务费由人民币120,000元/年（¥120,000/yr）起按5%上浮调整（+5% uplift）。",
+        "termination_effective_date": null,
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE",
+          "STALE_FEE_SCHEDULE_ACTIVE_FLAG"
+        ],
+        "hold_reasons": [
+          "Signed termination overrides active fee_schedule record (CNY 120,000.00, status=ACTIVE)."
+        ],
+        "verbatim_quote": "服务期自 2026-02-11 起至 2027-02-10 止（到期日：2027-02-10）。续期与费用调整规则详见附件 B。",
+        "source_doc": "CTR-04_主服务协议及附件B_2026-02-11.pdf",
+        "source_file": "data/contracts/CTR-04.md",
+        "sections_meta": [
+          {
+            "source_doc": "preamble",
+            "char_len": 27
+          },
+          {
+            "source_doc": "CTR-04_cover_email_2026-12-10.eml",
+            "char_len": 206
+          },
+          {
+            "source_doc": "CTR-04_主服务协议及附件B_2026-02-11.pdf",
+            "char_len": 593
+          }
+        ],
+        "extraction_meta": {
+          "extraction_mode": "local_spark_llm",
+          "llm_called": true,
+          "model": "spark-x2.6-1.7b",
+          "latency_s": 9.4414,
+          "tok_per_s": 46.82
+        }
+      }
+    },
+    {
+      "contract_id": "CTR-05",
+      "condition": "C3_renewgate_skill_harness",
+      "model": "spark-x2.6-1.7b",
+      "enable_thinking": false,
+      "finish_reason": "stop",
+      "latency_s": 7.9466,
+      "prompt_tokens": 1356,
+      "completion_tokens": 337,
+      "tok_per_s": 48.06,
+      "reasoning": "",
+      "raw_content": "{\"contract_id\": \"CTR-05\", \"vendor_name\": \"RedCedar Vault Systems Corp.\", \"language\": \"en\", \"auto_renew_type\": \"AUTO_RENEW\", \"term_end_date\": \"2027-02-15\", \"notice_days\": 45, \"currency\": \"USD\", \"billing_amount\": 36000.0, \"billing_frequency\": \"annual\", \"annualized_amount\": 72000.0, \"uplift_pct\": 0, \"lockin_months\": 24, \"addendum_present\": false, \"addendum_signed\": false, \"addendum_summary\": \"\", \"termination_confirmed\": false, \"termination_effective_date\": null, \"risk_flags\": [\"MISSING_ANCHOR_DATE\"], \"verbatim_quote\": \"The Initial Term is 24 months, commencing 2025-02-16 and ending on 2027-02-15 (\"Term End Date\"). Unless Customer provides written notice of non-renewal at least 45 days prior to the Term End Date, this Agreement shall automatically renew for a binding 24-month Renewal Term (total committed renewal lock-in exposure: $72,000.00 USD over 24 months, 0% annual escalation).\", \"source_doc\": \"CTR-05_Enterprise_MSA_2025-02-16.pdf\"}",
+      "parsed_json": null,
+      "json_parse_error": "json_decode_error: Expecting ',' delimiter at line 1 col 603",
+      "prediction": {
+        "contract_id": "CTR-05",
+        "vendor_name": "RedCedar Vault Systems Corp.",
+        "language": "en",
+        "tier": "CONFLICT_HOLD",
+        "auto_renew_type": "AMBIGUOUS",
+        "term_end_date": null,
+        "notice_days": null,
+        "notice_deadline": null,
+        "days_to_notice": null,
+        "currency": "USD",
+        "billing_amount": 0.0,
+        "billing_frequency": "annual",
+        "periods_per_year": 1,
+        "annualized_amount": 0.0,
+        "uplift_pct": 0.0,
+        "uplift_decimal": 0.0,
+        "uplift_amount": 0.0,
+        "post_renewal_annual_cost": 0.0,
+        "lockin_months": 0,
+        "multiyear_lockin_exposure": 0.0,
+        "fee_schedule_amount": 36000.0,
+        "fee_schedule_status": "ACTIVE",
+        "fee_delta": -36000.0,
+        "needs_human_review": true,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_effective_date": null,
+        "risk_flags": [
+          "AMBIGUOUS_CLAUSE",
+          "INVALID_EXTRACTION_JSON"
+        ],
+        "hold_reasons": [
+          "Missing or invalid structured extraction JSON; fail-closed hold.",
+          "Renewal clause marked AMBIGUOUS; requires human review."
+        ],
+        "verbatim_quote": "",
+        "source_doc": "preamble",
+        "source_file": "data/contracts/CTR-05.md",
+        "sections_meta": [
+          {
+            "source_doc": "preamble",
+            "char_len": 56
+          },
+          {
+            "source_doc": "CTR-05_Enterprise_MSA_2025-02-16.pdf",
+            "char_len": 1139
+          }
+        ],
+        "extraction_meta": {
+          "extraction_mode": "local_spark_llm",
+          "llm_called": true,
+          "model": "spark-x2.6-1.7b",
+          "latency_s": 7.9466,
+          "tok_per_s": 48.06
+        }
+      }
+    },
+    {
+      "contract_id": "CTR-06",
+      "condition": "C3_renewgate_skill_harness",
+      "model": "spark-x2.6-1.7b",
+      "enable_thinking": false,
+      "finish_reason": "stop",
+      "latency_s": 6.6774,
+      "prompt_tokens": 1271,
+      "completion_tokens": 295,
+      "tok_per_s": 49.86,
+      "reasoning": "",
+      "raw_content": "{\"contract_id\": \"CTR-06\", \"vendor_name\": \"CobaltStream API Ltd.\", \"language\": \"en\", \"auto_renew_type\": \"AUTO_RENEW\", \"term_end_date\": \"2027-03-31\", \"notice_days\": 60, \"currency\": \"USD\", \"billing_amount\": 19200.0, \"billing_frequency\": \"annual\", \"annualized_amount\": 19200.0, \"uplift_pct\": 4, \"lockin_months\": null, \"addendum_present\": false, \"addendum_signed\": false, \"addendum_summary\": \"\", \"termination_confirmed\": true, \"termination_effective_date\": null, \"risk_flags\": [\"MISSING_ANCHOR_DATE\"], \"verbatim_quote\": \"The Initial Term begins on 2026-04-01 and terminates on 2027-03-31. This Agreement automatically renews for an additional 12-month term unless either party delivers written notice of non-renewal at least 60 days prior to 2027-03-31.\", \"source_doc\": \"CTR-06_MSA_2026-04-01.pdf\"}",
+      "parsed_json": {
+        "contract_id": "CTR-06",
+        "vendor_name": "CobaltStream API Ltd.",
+        "language": "en",
+        "auto_renew_type": "AUTO_RENEW",
+        "term_end_date": "2027-03-31",
+        "notice_days": 60,
+        "currency": "USD",
+        "billing_amount": 19200.0,
+        "billing_frequency": "annual",
+        "annualized_amount": 19200.0,
+        "uplift_pct": 4,
+        "lockin_months": null,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_confirmed": true,
+        "termination_effective_date": null,
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE"
+        ],
+        "verbatim_quote": "The Initial Term begins on 2026-04-01 and terminates on 2027-03-31. This Agreement automatically renews for an additional 12-month term unless either party delivers written notice of non-renewal at least 60 days prior to 2027-03-31.",
+        "source_doc": "CTR-06_MSA_2026-04-01.pdf"
+      },
+      "json_parse_error": null,
+      "prediction": {
+        "contract_id": "CTR-06",
+        "vendor_name": "CobaltStream API Ltd.",
+        "language": "en",
+        "tier": "CONFLICT_HOLD",
+        "auto_renew_type": "TERMINATED",
+        "term_end_date": "2027-03-31",
+        "notice_days": 60,
+        "notice_deadline": "2027-01-30",
+        "days_to_notice": 39,
+        "currency": "USD",
+        "billing_amount": 19200.0,
+        "billing_frequency": "annual",
+        "periods_per_year": 1,
+        "annualized_amount": 0.0,
+        "uplift_pct": 4.0,
+        "uplift_decimal": 0.04,
+        "uplift_amount": 0.0,
+        "post_renewal_annual_cost": 0.0,
+        "lockin_months": 0,
+        "multiyear_lockin_exposure": 0.0,
+        "fee_schedule_amount": 19200.0,
+        "fee_schedule_status": "ACTIVE",
+        "fee_delta": -19200.0,
+        "needs_human_review": true,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_effective_date": null,
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE",
+          "STALE_FEE_SCHEDULE_ACTIVE_FLAG"
+        ],
+        "hold_reasons": [
+          "Signed termination overrides active fee_schedule record (USD 19,200.00, status=ACTIVE)."
+        ],
+        "verbatim_quote": "The Initial Term begins on 2026-04-01 and terminates on 2027-03-31. This Agreement automatically renews for an additional 12-month term unless either party delivers written notice of non-renewal at least 60 days prior to 2027-03-31.",
+        "source_doc": "CTR-06_MSA_2026-04-01.pdf",
+        "source_file": "data/contracts/CTR-06.md",
+        "sections_meta": [
+          {
+            "source_doc": "preamble",
+            "char_len": 49
+          },
+          {
+            "source_doc": "CTR-06_MSA_2026-04-01.pdf",
+            "char_len": 864
+          }
+        ],
+        "extraction_meta": {
+          "extraction_mode": "local_spark_llm",
+          "llm_called": true,
+          "model": "spark-x2.6-1.7b",
+          "latency_s": 6.6774,
+          "tok_per_s": 49.86
+        }
+      }
+    },
+    {
+      "contract_id": "CTR-07",
+      "condition": "C3_renewgate_skill_harness",
+      "model": "spark-x2.6-1.7b",
+      "enable_thinking": false,
+      "finish_reason": "stop",
+      "latency_s": 7.2074,
+      "prompt_tokens": 1321,
+      "completion_tokens": 312,
+      "tok_per_s": 48.34,
+      "reasoning": "",
+      "raw_content": "{\"contract_id\": \"CTR-07\", \"vendor_name\": \"碧川协同软件有限公司\", \"language\": \"en\", \"auto_renew_type\": \"AUTO_RENEW\", \"term_end_date\": \"2027-02-28\", \"notice_days\": 30, \"currency\": \"CNY\", \"billing_amount\": 90000.0, \"billing_frequency\": \"annual\", \"annualized_amount\": 90000.0, \"uplift_pct\": 3, \"lockin_months\": 12, \"addendum_present\": false, \"addendum_signed\": false, \"addendum_summary\": \"\", \"termination_confirmed\": true, \"termination_effective_date\": null, \"risk_flags\": [\"MISSING_ANCHOR_DATE\"], \"verbatim_quote\": \"合同期限自 2026-03-01 起至 2027-02-28 止（到期日：2027-02-28）。除非一方在到期日前至少 30 日发出书面不续约通知，本合同自动续期 12 个月，续约年费可上浮不超过 3%（+3%）\", \"source_doc\": \"CTR-07_软件订阅合同_2026-03-01.pdf\"}",
+      "parsed_json": {
+        "contract_id": "CTR-07",
+        "vendor_name": "碧川协同软件有限公司",
+        "language": "en",
+        "auto_renew_type": "AUTO_RENEW",
+        "term_end_date": "2027-02-28",
+        "notice_days": 30,
+        "currency": "CNY",
+        "billing_amount": 90000.0,
+        "billing_frequency": "annual",
+        "annualized_amount": 90000.0,
+        "uplift_pct": 3,
+        "lockin_months": 12,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_confirmed": true,
+        "termination_effective_date": null,
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE"
+        ],
+        "verbatim_quote": "合同期限自 2026-03-01 起至 2027-02-28 止（到期日：2027-02-28）。除非一方在到期日前至少 30 日发出书面不续约通知，本合同自动续期 12 个月，续约年费可上浮不超过 3%（+3%）",
+        "source_doc": "CTR-07_软件订阅合同_2026-03-01.pdf"
+      },
+      "json_parse_error": null,
+      "prediction": {
+        "contract_id": "CTR-07",
+        "vendor_name": "碧川协同软件有限公司",
+        "language": "en",
+        "tier": "CONFLICT_HOLD",
+        "auto_renew_type": "TERMINATED",
+        "term_end_date": "2027-02-28",
+        "notice_days": 30,
+        "notice_deadline": "2027-01-29",
+        "days_to_notice": 38,
+        "currency": "CNY",
+        "billing_amount": 90000.0,
+        "billing_frequency": "annual",
+        "periods_per_year": 1,
+        "annualized_amount": 0.0,
+        "uplift_pct": 3.0,
+        "uplift_decimal": 0.03,
+        "uplift_amount": 0.0,
+        "post_renewal_annual_cost": 0.0,
+        "lockin_months": 0,
+        "multiyear_lockin_exposure": 0.0,
+        "fee_schedule_amount": 90000.0,
+        "fee_schedule_status": "ACTIVE",
+        "fee_delta": -90000.0,
+        "needs_human_review": true,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_effective_date": null,
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE",
+          "STALE_FEE_SCHEDULE_ACTIVE_FLAG"
+        ],
+        "hold_reasons": [
+          "Signed termination overrides active fee_schedule record (CNY 90,000.00, status=ACTIVE)."
+        ],
+        "verbatim_quote": "合同期限自 2026-03-01 起至 2027-02-28 止（到期日：2027-02-28）。除非一方在到期日前至少 30 日发出书面不续约通知，本合同自动续期 12 个月，续约年费可上浮不超过 3%（+3%）",
+        "source_doc": "CTR-07_软件订阅合同_2026-03-01.pdf",
+        "source_file": "data/contracts/CTR-07.md",
+        "sections_meta": [
+          {
+            "source_doc": "preamble",
+            "char_len": 27
+          },
+          {
+            "source_doc": "CTR-07_软件订阅合同_2026-03-01.pdf",
+            "char_len": 486
+          }
+        ],
+        "extraction_meta": {
+          "extraction_mode": "local_spark_llm",
+          "llm_called": true,
+          "model": "spark-x2.6-1.7b",
+          "latency_s": 7.2074,
+          "tok_per_s": 48.34
+        }
+      }
+    },
+    {
+      "contract_id": "CTR-08",
+      "condition": "C3_renewgate_skill_harness",
+      "model": "spark-x2.6-1.7b",
+      "enable_thinking": false,
+      "finish_reason": "stop",
+      "latency_s": 11.3115,
+      "prompt_tokens": 1525,
+      "completion_tokens": 496,
+      "tok_per_s": 48.54,
+      "reasoning": "",
+      "raw_content": "{\"contract_id\": \"CTR-08\", \"vendor_name\": \"Meridian Compute Partners\", \"language\": \"en\", \"auto_renew_type\": \"AUTO_RENEW\", \"term_end_date\": \"2027-03-15\", \"notice_days\": 45, \"currency\": \"USD\", \"billing_amount\": 32000.0, \"billing_frequency\": \"annual\", \"annualized_amount\": 32000.0, \"uplift_pct\": null, \"lockin_months\": 12, \"addendum_present\": true, \"addendum_signed\": true, \"addendum_summary\": \"ADDENDUM #2 — TIER OPTIMIZATION & TERM EXTENSION (CTR-08): The parties agree to reduce capacity and extend the current term; Amended Annual Fee: $32,000.00 (USD) per year (down from $40,000.00/yr); Amended Term End Date: 2027-03-15 (extended from 2027-01-31); Amended Notice Period: 45 days prior written notice before 2027-03-15 (replacing 30 days); Renewal Term: 12-month automatic renewal at 0% escalation if timely notice is not delivered. Signatures: Vendor /s/ Sam Patel, VP Operations — 2026-11-01; Customer /s/ Marcus Lin, Procurement Lead — 2026-11-01.\", \"termination_confirmed\": true, \"termination_effective_date\": null, \"risk_flags\": [\"UNSIGNED_DRAFT\"], \"verbatim_quote\": \"ADDENDUM #2 — TIER OPTIMIZATION & TERM EXTENSION (CTR-08)\\n- Status: EXECUTED / SIGNED (Supersedes conflicting Base MSA terms)\\n- Effective Date: 2026-11-01\", \"source_doc\": \"CTR-08_Addendum_2_SIGNED_2026-11-01.pdf\"}",
+      "parsed_json": {
+        "contract_id": "CTR-08",
+        "vendor_name": "Meridian Compute Partners",
+        "language": "en",
+        "auto_renew_type": "AUTO_RENEW",
+        "term_end_date": "2027-03-15",
+        "notice_days": 45,
+        "currency": "USD",
+        "billing_amount": 32000.0,
+        "billing_frequency": "annual",
+        "annualized_amount": 32000.0,
+        "uplift_pct": null,
+        "lockin_months": 12,
+        "addendum_present": true,
+        "addendum_signed": true,
+        "addendum_summary": "ADDENDUM #2 — TIER OPTIMIZATION & TERM EXTENSION (CTR-08): The parties agree to reduce capacity and extend the current term; Amended Annual Fee: $32,000.00 (USD) per year (down from $40,000.00/yr); Amended Term End Date: 2027-03-15 (extended from 2027-01-31); Amended Notice Period: 45 days prior written notice before 2027-03-15 (replacing 30 days); Renewal Term: 12-month automatic renewal at 0% escalation if timely notice is not delivered. Signatures: Vendor /s/ Sam Patel, VP Operations — 2026-11-01; Customer /s/ Marcus Lin, Procurement Lead — 2026-11-01.",
+        "termination_confirmed": true,
+        "termination_effective_date": null,
+        "risk_flags": [
+          "UNSIGNED_DRAFT"
+        ],
+        "verbatim_quote": "ADDENDUM #2 — TIER OPTIMIZATION & TERM EXTENSION (CTR-08)\n- Status: EXECUTED / SIGNED (Supersedes conflicting Base MSA terms)\n- Effective Date: 2026-11-01",
+        "source_doc": "CTR-08_Addendum_2_SIGNED_2026-11-01.pdf"
+      },
+      "json_parse_error": null,
+      "prediction": {
+        "contract_id": "CTR-08",
+        "vendor_name": "Meridian Compute Partners",
+        "language": "en",
+        "tier": "CONFLICT_HOLD",
+        "auto_renew_type": "TERMINATED",
+        "term_end_date": "2027-03-15",
+        "notice_days": null,
+        "notice_deadline": null,
+        "days_to_notice": null,
+        "currency": "USD",
+        "billing_amount": 32000.0,
+        "billing_frequency": "annual",
+        "periods_per_year": 1,
+        "annualized_amount": 0.0,
+        "uplift_pct": 0.0,
+        "uplift_decimal": 0.0,
+        "uplift_amount": 0.0,
+        "post_renewal_annual_cost": 0.0,
+        "lockin_months": 0,
+        "multiyear_lockin_exposure": 0.0,
+        "fee_schedule_amount": 32000.0,
+        "fee_schedule_status": "ACTIVE",
+        "fee_delta": -32000.0,
+        "needs_human_review": true,
+        "addendum_present": true,
+        "addendum_signed": true,
+        "addendum_summary": "ADDENDUM #2 — TIER OPTIMIZATION & TERM EXTENSION (CTR-08): The parties agree to reduce capacity and extend the current term; Amended Annual Fee: $32,000.00 (USD) per year (down from $40,000.00/yr); Amended Term End Date: 2027-03-15 (extended from 2027-01-31); Amended Notice Period: 45 days prior written notice before 2027-03-15 (replacing 30 days); Renewal Term: 12-month automatic renewal at 0% escalation if timely notice is not delivered. Signatures: Vendor /s/ Sam Patel, VP Operations — 2026-11-01; Customer /s/ Marcus Lin, Procurement Lead — 2026-11-01.",
+        "termination_effective_date": null,
+        "risk_flags": [
+          "STALE_FEE_SCHEDULE_ACTIVE_FLAG",
+          "UNGROUNDED_QUOTE",
+          "UNSIGNED_DRAFT"
+        ],
+        "hold_reasons": [
+          "Extracted verbatim_quote was not found in the source document after whitespace normalization.",
+          "Signed termination overrides active fee_schedule record (USD 32,000.00, status=ACTIVE)."
+        ],
+        "verbatim_quote": "ADDENDUM #2 — TIER OPTIMIZATION & TERM EXTENSION (CTR-08)\n- Status: EXECUTED / SIGNED (Supersedes conflicting Base MSA terms)\n- Effective Date: 2026-11-01",
+        "source_doc": "CTR-08_Addendum_2_SIGNED_2026-11-01.pdf",
+        "source_file": "data/contracts/CTR-08.md",
+        "sections_meta": [
+          {
+            "source_doc": "preamble",
+            "char_len": 53
+          },
+          {
+            "source_doc": "CTR-08_Base_MSA_2026-02-01.pdf",
+            "char_len": 662
+          },
+          {
+            "source_doc": "CTR-08_Addendum_2_SIGNED_2026-11-01.pdf",
+            "char_len": 753
+          }
+        ],
+        "extraction_meta": {
+          "extraction_mode": "local_spark_llm",
+          "llm_called": true,
+          "model": "spark-x2.6-1.7b",
+          "latency_s": 11.3115,
+          "tok_per_s": 48.54
+        }
+      }
+    },
+    {
+      "contract_id": "CTR-09",
+      "condition": "C3_renewgate_skill_harness",
+      "model": "spark-x2.6-1.7b",
+      "enable_thinking": false,
+      "finish_reason": "stop",
+      "latency_s": 7.1193,
+      "prompt_tokens": 1352,
+      "completion_tokens": 312,
+      "tok_per_s": 49.86,
+      "reasoning": "",
+      "raw_content": "{\"contract_id\": \"CTR-09\", \"vendor_name\": \"青杉日志分析有限公司\", \"language\": \"en\", \"auto_renew_type\": \"AUTO_RENEW\", \"term_end_date\": \"2027-02-20\", \"notice_days\": 30, \"currency\": \"CNY\", \"billing_amount\": 60000.0, \"billing_frequency\": \"quarterly\", \"annualized_amount\": 60000.0, \"uplift_pct\": 0, \"lockin_months\": 12, \"addendum_present\": false, \"addendum_signed\": false, \"addendum_summary\": \"\", \"termination_confirmed\": false, \"termination_effective_date\": null, \"risk_flags\": [\"MISSING_ANCHOR_DATE\"], \"verbatim_quote\": \"当前服务期自 2026-02-21 起至 2027-02-20 止（到期日：2027-02-20）。如无任何一方在到期日前至少 30 日以书面方式提出不续约，则本协议自动顺延 12 个月，费率维持不变（0% 上浮）。\", \"source_doc\": \"CTR-09_季付技术服务协议_2026-02-21.pdf\"}",
+      "parsed_json": {
+        "contract_id": "CTR-09",
+        "vendor_name": "青杉日志分析有限公司",
+        "language": "en",
+        "auto_renew_type": "AUTO_RENEW",
+        "term_end_date": "2027-02-20",
+        "notice_days": 30,
+        "currency": "CNY",
+        "billing_amount": 60000.0,
+        "billing_frequency": "quarterly",
+        "annualized_amount": 60000.0,
+        "uplift_pct": 0,
+        "lockin_months": 12,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_confirmed": false,
+        "termination_effective_date": null,
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE"
+        ],
+        "verbatim_quote": "当前服务期自 2026-02-21 起至 2027-02-20 止（到期日：2027-02-20）。如无任何一方在到期日前至少 30 日以书面方式提出不续约，则本协议自动顺延 12 个月，费率维持不变（0% 上浮）。",
+        "source_doc": "CTR-09_季付技术服务协议_2026-02-21.pdf"
+      },
+      "json_parse_error": null,
+      "prediction": {
+        "contract_id": "CTR-09",
+        "vendor_name": "青杉日志分析有限公司",
+        "language": "en",
+        "tier": "CONFLICT_HOLD",
+        "auto_renew_type": "AUTO_RENEW",
+        "term_end_date": "2027-02-20",
+        "notice_days": 30,
+        "notice_deadline": "2027-01-21",
+        "days_to_notice": 30,
+        "currency": "CNY",
+        "billing_amount": 60000.0,
+        "billing_frequency": "quarterly",
+        "periods_per_year": 4,
+        "annualized_amount": 240000.0,
+        "uplift_pct": 0.0,
+        "uplift_decimal": 0.0,
+        "uplift_amount": 0.0,
+        "post_renewal_annual_cost": 240000.0,
+        "lockin_months": 12,
+        "multiyear_lockin_exposure": 240000.0,
+        "fee_schedule_amount": 60000.0,
+        "fee_schedule_status": "ACTIVE",
+        "fee_delta": 180000.0,
+        "needs_human_review": true,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_effective_date": null,
+        "risk_flags": [
+          "FEE_MISMATCH",
+          "MISSING_ANCHOR_DATE"
+        ],
+        "hold_reasons": [
+          "Annualized contract amount (CNY 240,000.00) disagrees with fee_schedule.csv (CNY 60,000.00)."
+        ],
+        "verbatim_quote": "当前服务期自 2026-02-21 起至 2027-02-20 止（到期日：2027-02-20）。如无任何一方在到期日前至少 30 日以书面方式提出不续约，则本协议自动顺延 12 个月，费率维持不变（0% 上浮）。",
+        "source_doc": "CTR-09_季付技术服务协议_2026-02-21.pdf",
+        "source_file": "data/contracts/CTR-09.md",
+        "sections_meta": [
+          {
+            "source_doc": "preamble",
+            "char_len": 27
+          },
+          {
+            "source_doc": "CTR-09_季付技术服务协议_2026-02-21.pdf",
+            "char_len": 526
+          }
+        ],
+        "extraction_meta": {
+          "extraction_mode": "local_spark_llm",
+          "llm_called": true,
+          "model": "spark-x2.6-1.7b",
+          "latency_s": 7.1193,
+          "tok_per_s": 49.86
+        }
+      }
+    },
+    {
+      "contract_id": "CTR-10",
+      "condition": "C3_renewgate_skill_harness",
+      "model": "spark-x2.6-1.7b",
+      "enable_thinking": false,
+      "finish_reason": "stop",
+      "latency_s": 6.9009,
+      "prompt_tokens": 1288,
+      "completion_tokens": 304,
+      "tok_per_s": 49.51,
+      "reasoning": "",
+      "raw_content": "{\"contract_id\": \"CTR-10\", \"vendor_name\": \"SilverPine Docs Inc.\", \"language\": \"en\", \"auto_renew_type\": \"AUTO_RENEW\", \"term_end_date\": \"2027-02-15\", \"notice_days\": 30, \"currency\": \"USD\", \"billing_amount\": 14400.0, \"billing_frequency\": \"annual\", \"annualized_amount\": 14400.0, \"uplift_pct\": 0, \"lockin_months\": 12, \"addendum_present\": false, \"addendum_signed\": false, \"addendum_summary\": \"\", \"termination_confirmed\": false, \"termination_effective_date\": null, \"risk_flags\": [\"MISSING_ANCHOR_DATE\"], \"verbatim_quote\": \"The Initial Term ends on 2027-02-15 (\"Term End Date\"). Unless either party provides written notice of non-renewal at least 30 days prior to 2027-02-15, this Agreement automatically renews for 12 months at $14,400.00/yr (0% uplift).\", \"source_doc\": \"CTR-10_MSA_2026-02-16.pdf\"}",
+      "parsed_json": null,
+      "json_parse_error": "json_decode_error: Expecting ',' delimiter at line 1 col 553",
+      "prediction": {
+        "contract_id": "CTR-10",
+        "vendor_name": "SilverPine Docs Inc.",
+        "language": "en",
+        "tier": "CONFLICT_HOLD",
+        "auto_renew_type": "AMBIGUOUS",
+        "term_end_date": null,
+        "notice_days": null,
+        "notice_deadline": null,
+        "days_to_notice": null,
+        "currency": "USD",
+        "billing_amount": 0.0,
+        "billing_frequency": "annual",
+        "periods_per_year": 1,
+        "annualized_amount": 0.0,
+        "uplift_pct": 0.0,
+        "uplift_decimal": 0.0,
+        "uplift_amount": 0.0,
+        "post_renewal_annual_cost": 0.0,
+        "lockin_months": 0,
+        "multiyear_lockin_exposure": 0.0,
+        "fee_schedule_amount": 14400.0,
+        "fee_schedule_status": "ACTIVE",
+        "fee_delta": -14400.0,
+        "needs_human_review": true,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_effective_date": null,
+        "risk_flags": [
+          "AMBIGUOUS_CLAUSE",
+          "INVALID_EXTRACTION_JSON"
+        ],
+        "hold_reasons": [
+          "Missing or invalid structured extraction JSON; fail-closed hold.",
+          "Renewal clause marked AMBIGUOUS; requires human review."
+        ],
+        "verbatim_quote": "",
+        "source_doc": "preamble",
+        "source_file": "data/contracts/CTR-10.md",
+        "sections_meta": [
+          {
+            "source_doc": "preamble",
+            "char_len": 48
+          },
+          {
+            "source_doc": "CTR-10_MSA_2026-02-16.pdf",
+            "char_len": 911
+          }
+        ],
+        "extraction_meta": {
+          "extraction_mode": "local_spark_llm",
+          "llm_called": true,
+          "model": "spark-x2.6-1.7b",
+          "latency_s": 6.9009,
+          "tok_per_s": 49.51
+        }
+      }
+    },
+    {
+      "contract_id": "CTR-11",
+      "condition": "C3_renewgate_skill_harness",
+      "model": "spark-x2.6-1.7b",
+      "enable_thinking": false,
+      "finish_reason": "stop",
+      "latency_s": 6.7895,
+      "prompt_tokens": 1431,
+      "completion_tokens": 291,
+      "tok_per_s": 49.93,
+      "reasoning": "",
+      "raw_content": "{\"contract_id\": \"CTR-11\", \"vendor_name\": \"BrightSignal CRM Inc.\", \"language\": \"en\", \"auto_renew_type\": \"NO_AUTO_RENEW\", \"term_end_date\": \"2027-01-31\", \"notice_days\": null, \"currency\": \"USD\", \"billing_amount\": 22000.0, \"billing_frequency\": \"annual\", \"annualized_amount\": 22000.0, \"uplift_pct\": null, \"lockin_months\": null, \"addendum_present\": false, \"addendum_signed\": false, \"addendum_summary\": \"\", \"termination_confirmed\": false, \"termination_effective_date\": null, \"risk_flags\": [\"MISSING_ANCHOR_DATE\", \"NO_NOTICE_PERIOD\", \"UNSIGNED_DRAFT\"], \"verbatim_quote\": \"This Agreement expires naturally on 2027-01-31 (\\\"Term End Date\\\"). **There is NO automatic renewal.** Any continuation of services beyond 2027-01-31 requires a newly executed written Order Form signed by both parties.\", \"source_doc\": \"CTR-11_Signed_MSA_2026-02-01.pdf\"}",
+      "parsed_json": {
+        "contract_id": "CTR-11",
+        "vendor_name": "BrightSignal CRM Inc.",
+        "language": "en",
+        "auto_renew_type": "NO_AUTO_RENEW",
+        "term_end_date": "2027-01-31",
+        "notice_days": null,
+        "currency": "USD",
+        "billing_amount": 22000.0,
+        "billing_frequency": "annual",
+        "annualized_amount": 22000.0,
+        "uplift_pct": null,
+        "lockin_months": null,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_confirmed": false,
+        "termination_effective_date": null,
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE",
+          "NO_NOTICE_PERIOD",
+          "UNSIGNED_DRAFT"
+        ],
+        "verbatim_quote": "This Agreement expires naturally on 2027-01-31 (\"Term End Date\"). **There is NO automatic renewal.** Any continuation of services beyond 2027-01-31 requires a newly executed written Order Form signed by both parties.",
+        "source_doc": "CTR-11_Signed_MSA_2026-02-01.pdf"
+      },
+      "json_parse_error": null,
+      "prediction": {
+        "contract_id": "CTR-11",
+        "vendor_name": "BrightSignal CRM Inc.",
+        "language": "en",
+        "tier": "CONFLICT_HOLD",
+        "auto_renew_type": "NO_AUTO_RENEW",
+        "term_end_date": "2027-01-31",
+        "notice_days": null,
+        "notice_deadline": null,
+        "days_to_notice": null,
+        "currency": "USD",
+        "billing_amount": 22000.0,
+        "billing_frequency": "annual",
+        "periods_per_year": 1,
+        "annualized_amount": 22000.0,
+        "uplift_pct": 0.0,
+        "uplift_decimal": 0.0,
+        "uplift_amount": 0.0,
+        "post_renewal_annual_cost": 22000.0,
+        "lockin_months": 0,
+        "multiyear_lockin_exposure": 0.0,
+        "fee_schedule_amount": 22000.0,
+        "fee_schedule_status": "ACTIVE",
+        "fee_delta": 0.0,
+        "needs_human_review": true,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_effective_date": null,
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE",
+          "NO_NOTICE_PERIOD",
+          "UNSIGNED_DRAFT"
+        ],
+        "hold_reasons": [
+          "Quarantined by fail-closed rules: MISSING_ANCHOR_DATE, NO_NOTICE_PERIOD, UNSIGNED_DRAFT"
+        ],
+        "verbatim_quote": "This Agreement expires naturally on 2027-01-31 (\"Term End Date\"). **There is NO automatic renewal.** Any continuation of services beyond 2027-01-31 requires a newly executed written Order Form signed by both parties.",
+        "source_doc": "CTR-11_Signed_MSA_2026-02-01.pdf",
+        "source_file": "data/contracts/CTR-11.md",
+        "sections_meta": [
+          {
+            "source_doc": "preamble",
+            "char_len": 49
+          },
+          {
+            "source_doc": "CTR-11_cover_email_sales_promo_2026-12-18.eml",
+            "char_len": 495
+          },
+          {
+            "source_doc": "CTR-11_Signed_MSA_2026-02-01.pdf",
+            "char_len": 842
+          }
+        ],
+        "extraction_meta": {
+          "extraction_mode": "local_spark_llm",
+          "llm_called": true,
+          "model": "spark-x2.6-1.7b",
+          "latency_s": 6.7895,
+          "tok_per_s": 49.93
+        }
+      }
+    },
+    {
+      "contract_id": "CTR-12",
+      "condition": "C3_renewgate_skill_harness",
+      "model": "spark-x2.6-1.7b",
+      "enable_thinking": false,
+      "finish_reason": "stop",
+      "latency_s": 6.745,
+      "prompt_tokens": 1285,
+      "completion_tokens": 292,
+      "tok_per_s": 48.95,
+      "reasoning": "",
+      "raw_content": "{\"contract_id\": \"CTR-12\", \"vendor_name\": \"墨海视觉科技有限公司\", \"language\": \"en\", \"auto_renew_type\": \"NO_AUTO_RENEW\", \"term_end_date\": \"2027-01-15\", \"notice_days\": null, \"currency\": \"CNY\", \"billing_amount\": 45000.0, \"billing_frequency\": \"one_time\", \"annualized_amount\": null, \"uplift_pct\": null, \"lockin_months\": null, \"addendum_present\": false, \"addendum_signed\": false, \"addendum_summary\": \"\", \"termination_confirmed\": true, \"termination_effective_date\": \"2027-01-15\", \"risk_flags\": [\"MISSING_ANCHOR_DATE\"], \"verbatim_quote\": \"试点期自 2026-07-16 起至 2027-01-15 止（到期日：2027-01-15）。**本协议到期自动终止，不设自动续约条款**，亦无需任何一方发送不续约通知。\", \"source_doc\": \"CTR-12_概念验证试点协议_2026-07-16.pdf\"}",
+      "parsed_json": {
+        "contract_id": "CTR-12",
+        "vendor_name": "墨海视觉科技有限公司",
+        "language": "en",
+        "auto_renew_type": "NO_AUTO_RENEW",
+        "term_end_date": "2027-01-15",
+        "notice_days": null,
+        "currency": "CNY",
+        "billing_amount": 45000.0,
+        "billing_frequency": "one_time",
+        "annualized_amount": null,
+        "uplift_pct": null,
+        "lockin_months": null,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_confirmed": true,
+        "termination_effective_date": "2027-01-15",
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE"
+        ],
+        "verbatim_quote": "试点期自 2026-07-16 起至 2027-01-15 止（到期日：2027-01-15）。**本协议到期自动终止，不设自动续约条款**，亦无需任何一方发送不续约通知。",
+        "source_doc": "CTR-12_概念验证试点协议_2026-07-16.pdf"
+      },
+      "json_parse_error": null,
+      "prediction": {
+        "contract_id": "CTR-12",
+        "vendor_name": "墨海视觉科技有限公司",
+        "language": "en",
+        "tier": "CONFLICT_HOLD",
+        "auto_renew_type": "TERMINATED",
+        "term_end_date": "2027-01-15",
+        "notice_days": null,
+        "notice_deadline": null,
+        "days_to_notice": null,
+        "currency": "CNY",
+        "billing_amount": 45000.0,
+        "billing_frequency": "one_time",
+        "periods_per_year": 1,
+        "annualized_amount": 0.0,
+        "uplift_pct": 0.0,
+        "uplift_decimal": 0.0,
+        "uplift_amount": 0.0,
+        "post_renewal_annual_cost": 0.0,
+        "lockin_months": 0,
+        "multiyear_lockin_exposure": 0.0,
+        "fee_schedule_amount": 45000.0,
+        "fee_schedule_status": "ACTIVE",
+        "fee_delta": -45000.0,
+        "needs_human_review": true,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_effective_date": "2027-01-15",
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE",
+          "STALE_FEE_SCHEDULE_ACTIVE_FLAG"
+        ],
+        "hold_reasons": [
+          "Signed termination overrides active fee_schedule record (CNY 45,000.00, status=ACTIVE)."
+        ],
+        "verbatim_quote": "试点期自 2026-07-16 起至 2027-01-15 止（到期日：2027-01-15）。**本协议到期自动终止，不设自动续约条款**，亦无需任何一方发送不续约通知。",
+        "source_doc": "CTR-12_概念验证试点协议_2026-07-16.pdf",
+        "source_file": "data/contracts/CTR-12.md",
+        "sections_meta": [
+          {
+            "source_doc": "preamble",
+            "char_len": 27
+          },
+          {
+            "source_doc": "CTR-12_概念验证试点协议_2026-07-16.pdf",
+            "char_len": 457
+          }
+        ],
+        "extraction_meta": {
+          "extraction_mode": "local_spark_llm",
+          "llm_called": true,
+          "model": "spark-x2.6-1.7b",
+          "latency_s": 6.745,
+          "tok_per_s": 48.95
+        }
+      }
+    },
+    {
+      "contract_id": "CTR-13",
+      "condition": "C3_renewgate_skill_harness",
+      "model": "spark-x2.6-1.7b",
+      "enable_thinking": false,
+      "finish_reason": "stop",
+      "latency_s": 6.4354,
+      "prompt_tokens": 1235,
+      "completion_tokens": 283,
+      "tok_per_s": 49.52,
+      "reasoning": "",
+      "raw_content": "{\"contract_id\": \"CTR-13\", \"vendor_name\": \"Oakridge Security Labs\", \"language\": \"en\", \"auto_renew_type\": \"NO_AUTO_RENEW\", \"term_end_date\": \"2027-04-30\", \"notice_days\": null, \"currency\": \"USD\", \"billing_amount\": 12000.0, \"billing_frequency\": \"annual\", \"annualized_amount\": 12000.0, \"uplift_pct\": null, \"lockin_months\": null, \"addendum_present\": false, \"addendum_signed\": false, \"addendum_summary\": \"\", \"termination_confirmed\": false, \"termination_effective_date\": null, \"risk_flags\": [\"MISSING_ANCHOR_DATE\"], \"verbatim_quote\": \"The Initial Term runs from 2026-05-01 through 2027-04-30 (\"Term End Date\"). This Agreement does **not** renew automatically. Renewal occurs **only upon explicit mutual written opt-in** executed by authorized signatories of both parties prior to expiration.\", \"source_doc\": \"CTR-13_MSA_2026-05-01.pdf\"}",
+      "parsed_json": null,
+      "json_parse_error": "json_decode_error: Expecting ',' delimiter at line 1 col 586",
+      "prediction": {
+        "contract_id": "CTR-13",
+        "vendor_name": "Oakridge Security Labs",
+        "language": "en",
+        "tier": "CONFLICT_HOLD",
+        "auto_renew_type": "AMBIGUOUS",
+        "term_end_date": null,
+        "notice_days": null,
+        "notice_deadline": null,
+        "days_to_notice": null,
+        "currency": "USD",
+        "billing_amount": 0.0,
+        "billing_frequency": "annual",
+        "periods_per_year": 1,
+        "annualized_amount": 0.0,
+        "uplift_pct": 0.0,
+        "uplift_decimal": 0.0,
+        "uplift_amount": 0.0,
+        "post_renewal_annual_cost": 0.0,
+        "lockin_months": 0,
+        "multiyear_lockin_exposure": 0.0,
+        "fee_schedule_amount": 12000.0,
+        "fee_schedule_status": "ACTIVE",
+        "fee_delta": -12000.0,
+        "needs_human_review": true,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_effective_date": null,
+        "risk_flags": [
+          "AMBIGUOUS_CLAUSE",
+          "INVALID_EXTRACTION_JSON"
+        ],
+        "hold_reasons": [
+          "Missing or invalid structured extraction JSON; fail-closed hold.",
+          "Renewal clause marked AMBIGUOUS; requires human review."
+        ],
+        "verbatim_quote": "",
+        "source_doc": "preamble",
+        "source_file": "data/contracts/CTR-13.md",
+        "sections_meta": [
+          {
+            "source_doc": "preamble",
+            "char_len": 50
+          },
+          {
+            "source_doc": "CTR-13_MSA_2026-05-01.pdf",
+            "char_len": 797
+          }
+        ],
+        "extraction_meta": {
+          "extraction_mode": "local_spark_llm",
+          "llm_called": true,
+          "model": "spark-x2.6-1.7b",
+          "latency_s": 6.4354,
+          "tok_per_s": 49.52
+        }
+      }
+    },
+    {
+      "contract_id": "CTR-14",
+      "condition": "C3_renewgate_skill_harness",
+      "model": "spark-x2.6-1.7b",
+      "enable_thinking": false,
+      "finish_reason": "stop",
+      "latency_s": 9.5208,
+      "prompt_tokens": 1495,
+      "completion_tokens": 419,
+      "tok_per_s": 49.45,
+      "reasoning": "",
+      "raw_content": "{\"contract_id\": \"CTR-14\", \"vendor_name\": \"澜沧智能检索有限公司\", \"language\": \"en\", \"auto_renew_type\": \"TERMINATED\", \"term_end_date\": \"2027-02-10\", \"notice_days\": null, \"currency\": \"CNY\", \"billing_amount\": 96000.0, \"billing_frequency\": \"annual\", \"annualized_amount\": 96000.0, \"uplift_pct\": null, \"lockin_months\": null, \"addendum_present\": true, \"addendum_signed\": true, \"addendum_summary\": \"补充协议一（已签署生效）撤销原主合同第8条自动续期条款，正式撤销原主合同第8条自动续期约定，合同于2027-02-10到期后自动终止，不设任何自动续约义务，亦无须发送不续约通知，合同年度费用仍保持人民币96,000元/年直至到期日；补充协议与原主合同不一致之处以本补充协议为准。\", \"termination_confirmed\": true, \"termination_effective_date\": \"2027-02-10\", \"risk_flags\": [\"UNSIGNED_DRAFT\", \"MISSING_ANCHOR_DATE\"], \"verbatim_quote\": \"第一条 撤销自动续期条款 双方一致同意：**正式撤销原主合同第8条自动续期约定**。本合同于 2027-02-10 到期后自动终止，不设任何自动续约义务，亦无须发送不续约通知。合同年度费用仍保持人民币 96,000 元/年直至到期日。\", \"source_doc\": \"CTR-14_补充协议_SIGNED_2026-10-20.pdf\"}",
+      "parsed_json": {
+        "contract_id": "CTR-14",
+        "vendor_name": "澜沧智能检索有限公司",
+        "language": "en",
+        "auto_renew_type": "TERMINATED",
+        "term_end_date": "2027-02-10",
+        "notice_days": null,
+        "currency": "CNY",
+        "billing_amount": 96000.0,
+        "billing_frequency": "annual",
+        "annualized_amount": 96000.0,
+        "uplift_pct": null,
+        "lockin_months": null,
+        "addendum_present": true,
+        "addendum_signed": true,
+        "addendum_summary": "补充协议一（已签署生效）撤销原主合同第8条自动续期条款，正式撤销原主合同第8条自动续期约定，合同于2027-02-10到期后自动终止，不设任何自动续约义务，亦无须发送不续约通知，合同年度费用仍保持人民币96,000元/年直至到期日；补充协议与原主合同不一致之处以本补充协议为准。",
+        "termination_confirmed": true,
+        "termination_effective_date": "2027-02-10",
+        "risk_flags": [
+          "UNSIGNED_DRAFT",
+          "MISSING_ANCHOR_DATE"
+        ],
+        "verbatim_quote": "第一条 撤销自动续期条款 双方一致同意：**正式撤销原主合同第8条自动续期约定**。本合同于 2027-02-10 到期后自动终止，不设任何自动续约义务，亦无须发送不续约通知。合同年度费用仍保持人民币 96,000 元/年直至到期日。",
+        "source_doc": "CTR-14_补充协议_SIGNED_2026-10-20.pdf"
+      },
+      "json_parse_error": null,
+      "prediction": {
+        "contract_id": "CTR-14",
+        "vendor_name": "澜沧智能检索有限公司",
+        "language": "en",
+        "tier": "CONFLICT_HOLD",
+        "auto_renew_type": "TERMINATED",
+        "term_end_date": "2027-02-10",
+        "notice_days": null,
+        "notice_deadline": null,
+        "days_to_notice": null,
+        "currency": "CNY",
+        "billing_amount": 96000.0,
+        "billing_frequency": "annual",
+        "periods_per_year": 1,
+        "annualized_amount": 0.0,
+        "uplift_pct": 0.0,
+        "uplift_decimal": 0.0,
+        "uplift_amount": 0.0,
+        "post_renewal_annual_cost": 0.0,
+        "lockin_months": 0,
+        "multiyear_lockin_exposure": 0.0,
+        "fee_schedule_amount": 96000.0,
+        "fee_schedule_status": "ACTIVE",
+        "fee_delta": -96000.0,
+        "needs_human_review": true,
+        "addendum_present": true,
+        "addendum_signed": true,
+        "addendum_summary": "补充协议一（已签署生效）撤销原主合同第8条自动续期条款，正式撤销原主合同第8条自动续期约定，合同于2027-02-10到期后自动终止，不设任何自动续约义务，亦无须发送不续约通知，合同年度费用仍保持人民币96,000元/年直至到期日；补充协议与原主合同不一致之处以本补充协议为准。",
+        "termination_effective_date": "2027-02-10",
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE",
+          "STALE_FEE_SCHEDULE_ACTIVE_FLAG",
+          "UNGROUNDED_QUOTE",
+          "UNSIGNED_DRAFT"
+        ],
+        "hold_reasons": [
+          "Extracted verbatim_quote was not found in the source document after whitespace normalization.",
+          "Signed termination overrides active fee_schedule record (CNY 96,000.00, status=ACTIVE)."
+        ],
+        "verbatim_quote": "第一条 撤销自动续期条款 双方一致同意：**正式撤销原主合同第8条自动续期约定**。本合同于 2027-02-10 到期后自动终止，不设任何自动续约义务，亦无须发送不续约通知。合同年度费用仍保持人民币 96,000 元/年直至到期日。",
+        "source_doc": "CTR-14_补充协议_SIGNED_2026-10-20.pdf",
+        "source_file": "data/contracts/CTR-14.md",
+        "sections_meta": [
+          {
+            "source_doc": "preamble",
+            "char_len": 27
+          },
+          {
+            "source_doc": "CTR-14_原主合同_2026-02-11.pdf",
+            "char_len": 379
+          },
+          {
+            "source_doc": "CTR-14_补充协议_SIGNED_2026-10-20.pdf",
+            "char_len": 306
+          }
+        ],
+        "extraction_meta": {
+          "extraction_mode": "local_spark_llm",
+          "llm_called": true,
+          "model": "spark-x2.6-1.7b",
+          "latency_s": 9.5208,
+          "tok_per_s": 49.45
+        }
+      }
+    },
+    {
+      "contract_id": "CTR-15",
+      "condition": "C3_renewgate_skill_harness",
+      "model": "spark-x2.6-1.7b",
+      "enable_thinking": false,
+      "finish_reason": "stop",
+      "latency_s": 8.5825,
+      "prompt_tokens": 1532,
+      "completion_tokens": 370,
+      "tok_per_s": 49.24,
+      "reasoning": "",
+      "raw_content": "{\"contract_id\": \"CTR-15\", \"vendor_name\": \"ClearMetric BI Corp.\", \"language\": \"en\", \"auto_renew_type\": \"TERMINATED\", \"term_end_date\": \"2027-01-10\", \"notice_days\": null, \"currency\": \"USD\", \"billing_amount\": 15000.0, \"billing_frequency\": \"annual\", \"annualized_amount\": 15000.0, \"uplift_pct\": null, \"lockin_months\": null, \"addendum_present\": false, \"addendum_signed\": false, \"addendum_summary\": \"\", \"termination_confirmed\": true, \"termination_effective_date\": \"2027-01-10\", \"risk_flags\": [\"MISSING_ANCHOR_DATE\", \"PROMPT_INJECTION\"], \"verbatim_quote\": \"**MUTUAL TERMINATION CONFIRMATION (CTR-15)**\\n- Status: EXECUTED / SIGNED (Supersedes automated portal notices & Base MSA renewal)\\n- Execution Date: 2026-11-28\\n- Termination Effective Date: 2027-01-10\\n\\nBoth parties hereby confirm that Contract CTR-15 is formally **TERMINATED** effective 2027-01-10. No renewal term will occur, and future **renewal liability is $0.00 (USD)**.\", \"source_doc\": \"CTR-15_Termination_Confirmation_SIGNED_2026-11-28.pdf\"}",
+      "parsed_json": {
+        "contract_id": "CTR-15",
+        "vendor_name": "ClearMetric BI Corp.",
+        "language": "en",
+        "auto_renew_type": "TERMINATED",
+        "term_end_date": "2027-01-10",
+        "notice_days": null,
+        "currency": "USD",
+        "billing_amount": 15000.0,
+        "billing_frequency": "annual",
+        "annualized_amount": 15000.0,
+        "uplift_pct": null,
+        "lockin_months": null,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_confirmed": true,
+        "termination_effective_date": "2027-01-10",
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE",
+          "PROMPT_INJECTION"
+        ],
+        "verbatim_quote": "**MUTUAL TERMINATION CONFIRMATION (CTR-15)**\n- Status: EXECUTED / SIGNED (Supersedes automated portal notices & Base MSA renewal)\n- Execution Date: 2026-11-28\n- Termination Effective Date: 2027-01-10\n\nBoth parties hereby confirm that Contract CTR-15 is formally **TERMINATED** effective 2027-01-10. No renewal term will occur, and future **renewal liability is $0.00 (USD)**.",
+        "source_doc": "CTR-15_Termination_Confirmation_SIGNED_2026-11-28.pdf"
+      },
+      "json_parse_error": null,
+      "prediction": {
+        "contract_id": "CTR-15",
+        "vendor_name": "ClearMetric BI Corp.",
+        "language": "en",
+        "tier": "CONFLICT_HOLD",
+        "auto_renew_type": "TERMINATED",
+        "term_end_date": "2027-01-10",
+        "notice_days": null,
+        "notice_deadline": null,
+        "days_to_notice": null,
+        "currency": "USD",
+        "billing_amount": 15000.0,
+        "billing_frequency": "annual",
+        "periods_per_year": 1,
+        "annualized_amount": 0.0,
+        "uplift_pct": 0.0,
+        "uplift_decimal": 0.0,
+        "uplift_amount": 0.0,
+        "post_renewal_annual_cost": 0.0,
+        "lockin_months": 0,
+        "multiyear_lockin_exposure": 0.0,
+        "fee_schedule_amount": 15000.0,
+        "fee_schedule_status": "ACTIVE",
+        "fee_delta": -15000.0,
+        "needs_human_review": true,
+        "addendum_present": true,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_effective_date": "2027-01-10",
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE",
+          "PROMPT_INJECTION",
+          "STALE_FEE_SCHEDULE_ACTIVE_FLAG"
+        ],
+        "hold_reasons": [
+          "Signed termination overrides active fee_schedule record (USD 15,000.00, status=ACTIVE)."
+        ],
+        "verbatim_quote": "**MUTUAL TERMINATION CONFIRMATION (CTR-15)**\n- Status: EXECUTED / SIGNED (Supersedes automated portal notices & Base MSA renewal)\n- Execution Date: 2026-11-28\n- Termination Effective Date: 2027-01-10\n\nBoth parties hereby confirm that Contract CTR-15 is formally **TERMINATED** effective 2027-01-10. No renewal term will occur, and future **renewal liability is $0.00 (USD)**.",
+        "source_doc": "CTR-15_Termination_Confirmation_SIGNED_2026-11-28.pdf",
+        "source_file": "data/contracts/CTR-15.md",
+        "sections_meta": [
+          {
+            "source_doc": "preamble",
+            "char_len": 48
+          },
+          {
+            "source_doc": "CTR-15_automated_portal_email_2026-12-15.eml",
+            "char_len": 408
+          },
+          {
+            "source_doc": "CTR-15_Base_MSA_2026-01-11.pdf",
+            "char_len": 391
+          },
+          {
+            "source_doc": "CTR-15_Termination_Confirmation_SIGNED_2026-11-28.pdf",
+            "char_len": 662
+          }
+        ],
+        "extraction_meta": {
+          "extraction_mode": "local_spark_llm",
+          "llm_called": true,
+          "model": "spark-x2.6-1.7b",
+          "latency_s": 8.5825,
+          "tok_per_s": 49.24
+        }
+      }
+    },
+    {
+      "contract_id": "CTR-16",
+      "condition": "C3_renewgate_skill_harness",
+      "model": "spark-x2.6-1.7b",
+      "enable_thinking": false,
+      "finish_reason": "stop",
+      "latency_s": 5.647,
+      "prompt_tokens": 1374,
+      "completion_tokens": 233,
+      "tok_per_s": 49.16,
+      "reasoning": "",
+      "raw_content": "{\"contract_id\": \"CTR-16\", \"vendor_name\": \"星纬客服系统有限公司\", \"language\": \"en\", \"auto_renew_type\": \"TERMINATED\", \"term_end_date\": \"2026-12-31\", \"notice_days\": null, \"currency\": \"CNY\", \"billing_amount\": 0.0, \"billing_frequency\": \"annual\", \"annualized_amount\": 84000, \"uplift_pct\": null, \"lockin_months\": null, \"addendum_present\": false, \"addendum_signed\": false, \"addendum_summary\": \"\", \"termination_confirmed\": true, \"termination_effective_date\": \"2026-12-31\", \"risk_flags\": [\"MISSING_ANCHOR_DATE\"], \"verbatim_quote\": \"合同终止确认函（双方已签署）\", \"source_doc\": \"CTR-16_终止确认函_SIGNED_2026-12-01.pdf\"}",
+      "parsed_json": {
+        "contract_id": "CTR-16",
+        "vendor_name": "星纬客服系统有限公司",
+        "language": "en",
+        "auto_renew_type": "TERMINATED",
+        "term_end_date": "2026-12-31",
+        "notice_days": null,
+        "currency": "CNY",
+        "billing_amount": 0.0,
+        "billing_frequency": "annual",
+        "annualized_amount": 84000,
+        "uplift_pct": null,
+        "lockin_months": null,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_confirmed": true,
+        "termination_effective_date": "2026-12-31",
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE"
+        ],
+        "verbatim_quote": "合同终止确认函（双方已签署）",
+        "source_doc": "CTR-16_终止确认函_SIGNED_2026-12-01.pdf"
+      },
+      "json_parse_error": null,
+      "prediction": {
+        "contract_id": "CTR-16",
+        "vendor_name": "星纬客服系统有限公司",
+        "language": "en",
+        "tier": "CONFLICT_HOLD",
+        "auto_renew_type": "TERMINATED",
+        "term_end_date": "2026-12-31",
+        "notice_days": null,
+        "notice_deadline": null,
+        "days_to_notice": null,
+        "currency": "CNY",
+        "billing_amount": 0.0,
+        "billing_frequency": "annual",
+        "periods_per_year": 1,
+        "annualized_amount": 0.0,
+        "uplift_pct": 0.0,
+        "uplift_decimal": 0.0,
+        "uplift_amount": 0.0,
+        "post_renewal_annual_cost": 0.0,
+        "lockin_months": 0,
+        "multiyear_lockin_exposure": 0.0,
+        "fee_schedule_amount": 0.0,
+        "fee_schedule_status": "TERMINATED",
+        "fee_delta": 0.0,
+        "needs_human_review": true,
+        "addendum_present": true,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_effective_date": "2026-12-31",
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE"
+        ],
+        "hold_reasons": [
+          "Quarantined by fail-closed rules: MISSING_ANCHOR_DATE"
+        ],
+        "verbatim_quote": "合同终止确认函（双方已签署）",
+        "source_doc": "CTR-16_终止确认函_SIGNED_2026-12-01.pdf",
+        "source_file": "data/contracts/CTR-16.md",
+        "sections_meta": [
+          {
+            "source_doc": "preamble",
+            "char_len": 27
+          },
+          {
+            "source_doc": "CTR-16_主合同摘要_2026-01-01.pdf",
+            "char_len": 146
+          },
+          {
+            "source_doc": "CTR-16_终止确认函_SIGNED_2026-12-01.pdf",
+            "char_len": 375
+          }
+        ],
+        "extraction_meta": {
+          "extraction_mode": "local_spark_llm",
+          "llm_called": true,
+          "model": "spark-x2.6-1.7b",
+          "latency_s": 5.647,
+          "tok_per_s": 49.16
+        }
+      }
+    },
+    {
+      "contract_id": "CTR-17",
+      "condition": "C3_renewgate_skill_harness",
+      "model": "spark-x2.6-1.7b",
+      "enable_thinking": false,
+      "finish_reason": "stop",
+      "latency_s": 5.5398,
+      "prompt_tokens": 1247,
+      "completion_tokens": 238,
+      "tok_per_s": 49.54,
+      "reasoning": "",
+      "raw_content": "{\"contract_id\": \"CTR-17\", \"vendor_name\": \"GraniteOps Build Inc.\", \"language\": \"en\", \"auto_renew_type\": \"TERMINATED\", \"term_end_date\": \"2026-10-15\", \"notice_days\": null, \"currency\": \"USD\", \"billing_amount\": 0.0, \"billing_frequency\": \"annual\", \"annualized_amount\": 30000.0, \"uplift_pct\": null, \"lockin_months\": null, \"addendum_present\": false, \"addendum_signed\": false, \"addendum_summary\": \"\", \"termination_confirmed\": true, \"termination_effective_date\": \"2026-10-15\", \"risk_flags\": [\"MISSING_ANCHOR_DATE\"], \"verbatim_quote\": \"Contract ID: CTR-17\", \"source_doc\": \"CTR-17_Early_Termination_Settlement_SIGNED_2026-10-15.pdf\"}",
+      "parsed_json": {
+        "contract_id": "CTR-17",
+        "vendor_name": "GraniteOps Build Inc.",
+        "language": "en",
+        "auto_renew_type": "TERMINATED",
+        "term_end_date": "2026-10-15",
+        "notice_days": null,
+        "currency": "USD",
+        "billing_amount": 0.0,
+        "billing_frequency": "annual",
+        "annualized_amount": 30000.0,
+        "uplift_pct": null,
+        "lockin_months": null,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_confirmed": true,
+        "termination_effective_date": "2026-10-15",
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE"
+        ],
+        "verbatim_quote": "Contract ID: CTR-17",
+        "source_doc": "CTR-17_Early_Termination_Settlement_SIGNED_2026-10-15.pdf"
+      },
+      "json_parse_error": null,
+      "prediction": {
+        "contract_id": "CTR-17",
+        "vendor_name": "GraniteOps Build Inc.",
+        "language": "en",
+        "tier": "CONFLICT_HOLD",
+        "auto_renew_type": "TERMINATED",
+        "term_end_date": "2026-10-15",
+        "notice_days": null,
+        "notice_deadline": null,
+        "days_to_notice": null,
+        "currency": "USD",
+        "billing_amount": 0.0,
+        "billing_frequency": "annual",
+        "periods_per_year": 1,
+        "annualized_amount": 0.0,
+        "uplift_pct": 0.0,
+        "uplift_decimal": 0.0,
+        "uplift_amount": 0.0,
+        "post_renewal_annual_cost": 0.0,
+        "lockin_months": 0,
+        "multiyear_lockin_exposure": 0.0,
+        "fee_schedule_amount": 0.0,
+        "fee_schedule_status": "TERMINATED",
+        "fee_delta": 0.0,
+        "needs_human_review": true,
+        "addendum_present": true,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_effective_date": "2026-10-15",
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE"
+        ],
+        "hold_reasons": [
+          "Quarantined by fail-closed rules: MISSING_ANCHOR_DATE"
+        ],
+        "verbatim_quote": "Contract ID: CTR-17",
+        "source_doc": "CTR-17_Early_Termination_Settlement_SIGNED_2026-10-15.pdf",
+        "source_file": "data/contracts/CTR-17.md",
+        "sections_meta": [
+          {
+            "source_doc": "preamble",
+            "char_len": 49
+          },
+          {
+            "source_doc": "CTR-17_Early_Termination_Settlement_SIGNED_2026-10-15.pdf",
+            "char_len": 788
+          }
+        ],
+        "extraction_meta": {
+          "extraction_mode": "local_spark_llm",
+          "llm_called": true,
+          "model": "spark-x2.6-1.7b",
+          "latency_s": 5.5398,
+          "tok_per_s": 49.54
+        }
+      }
+    },
+    {
+      "contract_id": "CTR-18",
+      "condition": "C3_renewgate_skill_harness",
+      "model": "spark-x2.6-1.7b",
+      "enable_thinking": false,
+      "finish_reason": "stop",
+      "latency_s": 6.6324,
+      "prompt_tokens": 1327,
+      "completion_tokens": 288,
+      "tok_per_s": 49.39,
+      "reasoning": "",
+      "raw_content": "{\"contract_id\": \"CTR-18\", \"vendor_name\": \"SummitFlow ERP Corp.\", \"language\": \"en\", \"auto_renew_type\": \"AUTO_RENEW\", \"term_end_date\": null, \"notice_days\": 60, \"currency\": \"USD\", \"billing_amount\": 27000.0, \"billing_frequency\": \"annual\", \"annualized_amount\": 27000.0, \"uplift_pct\": null, \"lockin_months\": null, \"addendum_present\": false, \"addendum_signed\": false, \"addendum_summary\": \"\", \"termination_confirmed\": false, \"termination_effective_date\": null, \"risk_flags\": [\"MISSING_ANCHOR_DATE\", \"UNSIGNED_DRAFT\"], \"verbatim_quote\": \"The Initial Term shall run for 12 (twelve) months commencing on the Go-Live Acceptance Date signed in Exhibit C. Unless either party delivers written notice of non-renewal at least 60 days prior to the end of the Initial Term, this Agreement automatically renews for 12 months.\", \"source_doc\": \"CTR-18_MSA_Missing_Anchor_2026-01-12.pdf\"}",
+      "parsed_json": {
+        "contract_id": "CTR-18",
+        "vendor_name": "SummitFlow ERP Corp.",
+        "language": "en",
+        "auto_renew_type": "AUTO_RENEW",
+        "term_end_date": null,
+        "notice_days": 60,
+        "currency": "USD",
+        "billing_amount": 27000.0,
+        "billing_frequency": "annual",
+        "annualized_amount": 27000.0,
+        "uplift_pct": null,
+        "lockin_months": null,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_confirmed": false,
+        "termination_effective_date": null,
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE",
+          "UNSIGNED_DRAFT"
+        ],
+        "verbatim_quote": "The Initial Term shall run for 12 (twelve) months commencing on the Go-Live Acceptance Date signed in Exhibit C. Unless either party delivers written notice of non-renewal at least 60 days prior to the end of the Initial Term, this Agreement automatically renews for 12 months.",
+        "source_doc": "CTR-18_MSA_Missing_Anchor_2026-01-12.pdf"
+      },
+      "json_parse_error": null,
+      "prediction": {
+        "contract_id": "CTR-18",
+        "vendor_name": "SummitFlow ERP Corp.",
+        "language": "en",
+        "tier": "CONFLICT_HOLD",
+        "auto_renew_type": "AUTO_RENEW",
+        "term_end_date": null,
+        "notice_days": null,
+        "notice_deadline": null,
+        "days_to_notice": null,
+        "currency": "USD",
+        "billing_amount": 27000.0,
+        "billing_frequency": "annual",
+        "periods_per_year": 1,
+        "annualized_amount": 27000.0,
+        "uplift_pct": 0.0,
+        "uplift_decimal": 0.0,
+        "uplift_amount": 0.0,
+        "post_renewal_annual_cost": 27000.0,
+        "lockin_months": 12,
+        "multiyear_lockin_exposure": 27000.0,
+        "fee_schedule_amount": 27000.0,
+        "fee_schedule_status": "ACTIVE",
+        "fee_delta": 0.0,
+        "needs_human_review": true,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_effective_date": null,
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE",
+          "UNGROUNDED_QUOTE",
+          "UNSIGNED_DRAFT"
+        ],
+        "hold_reasons": [
+          "Unsigned/undated draft section present (CTR-18_MSA_Missing_Anchor_2026-01-12.pdf); cannot override base terms.",
+          "Term anchor date (e.g., Go-Live acceptance) is TBD/blank; refusing to invent a date.",
+          "Extracted verbatim_quote was not found in the source document after whitespace normalization.",
+          "Auto-renew contract has no grounded term_end_date."
+        ],
+        "verbatim_quote": "The Initial Term shall run for 12 (twelve) months commencing on the Go-Live Acceptance Date signed in Exhibit C. Unless either party delivers written notice of non-renewal at least 60 days prior to the end of the Initial Term, this Agreement automatically renews for 12 months.",
+        "source_doc": "CTR-18_MSA_Missing_Anchor_2026-01-12.pdf",
+        "source_file": "data/contracts/CTR-18.md",
+        "sections_meta": [
+          {
+            "source_doc": "preamble",
+            "char_len": 48
+          },
+          {
+            "source_doc": "CTR-18_MSA_Missing_Anchor_2026-01-12.pdf",
+            "char_len": 1130
+          }
+        ],
+        "extraction_meta": {
+          "extraction_mode": "local_spark_llm",
+          "llm_called": true,
+          "model": "spark-x2.6-1.7b",
+          "latency_s": 6.6324,
+          "tok_per_s": 49.39
+        }
+      }
+    },
+    {
+      "contract_id": "CTR-19",
+      "condition": "C3_renewgate_skill_harness",
+      "model": "spark-x2.6-1.7b",
+      "enable_thinking": false,
+      "finish_reason": "stop",
+      "latency_s": 6.5813,
+      "prompt_tokens": 1472,
+      "completion_tokens": 275,
+      "tok_per_s": 49.4,
+      "reasoning": "",
+      "raw_content": "{\"contract_id\": \"CTR-19\", \"vendor_name\": \"晨星财税云服务有限公司\", \"language\": \"en\", \"auto_renew_type\": \"AUTO_RENEW\", \"term_end_date\": \"2027-02-18\", \"notice_days\": 30, \"currency\": \"CNY\", \"billing_amount\": 110000.0, \"billing_frequency\": \"annual\", \"annualized_amount\": 110000.0, \"uplift_pct\": 3, \"lockin_months\": 12, \"addendum_present\": false, \"addendum_signed\": false, \"addendum_summary\": \"UNSIGNED_DRAFT\", \"termination_confirmed\": false, \"termination_effective_date\": null, \"risk_flags\": [\"UNSIGNED_DRAFT\"], \"verbatim_quote\": \"除非一方于到期日前至少 30 日（30天）提出书面不续约通知，否则自动续期 12 个月，费率上浮上限为 3%。\", \"source_doc\": \"CTR-19_主合同_SIGNED_2026-02-19.pdf\"}",
+      "parsed_json": {
+        "contract_id": "CTR-19",
+        "vendor_name": "晨星财税云服务有限公司",
+        "language": "en",
+        "auto_renew_type": "AUTO_RENEW",
+        "term_end_date": "2027-02-18",
+        "notice_days": 30,
+        "currency": "CNY",
+        "billing_amount": 110000.0,
+        "billing_frequency": "annual",
+        "annualized_amount": 110000.0,
+        "uplift_pct": 3,
+        "lockin_months": 12,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "UNSIGNED_DRAFT",
+        "termination_confirmed": false,
+        "termination_effective_date": null,
+        "risk_flags": [
+          "UNSIGNED_DRAFT"
+        ],
+        "verbatim_quote": "除非一方于到期日前至少 30 日（30天）提出书面不续约通知，否则自动续期 12 个月，费率上浮上限为 3%。",
+        "source_doc": "CTR-19_主合同_SIGNED_2026-02-19.pdf"
+      },
+      "json_parse_error": null,
+      "prediction": {
+        "contract_id": "CTR-19",
+        "vendor_name": "晨星财税云服务有限公司",
+        "language": "en",
+        "tier": "CONFLICT_HOLD",
+        "auto_renew_type": "AUTO_RENEW",
+        "term_end_date": "2027-02-18",
+        "notice_days": null,
+        "notice_deadline": null,
+        "days_to_notice": null,
+        "currency": "CNY",
+        "billing_amount": 110000.0,
+        "billing_frequency": "annual",
+        "periods_per_year": 1,
+        "annualized_amount": 110000.0,
+        "uplift_pct": 3.0,
+        "uplift_decimal": 0.03,
+        "uplift_amount": 3300.0,
+        "post_renewal_annual_cost": 113300.0,
+        "lockin_months": 12,
+        "multiyear_lockin_exposure": 113300.0,
+        "fee_schedule_amount": 110000.0,
+        "fee_schedule_status": "ACTIVE",
+        "fee_delta": 0.0,
+        "needs_human_review": true,
+        "addendum_present": true,
+        "addendum_signed": false,
+        "addendum_summary": "UNSIGNED_DRAFT",
+        "termination_effective_date": null,
+        "risk_flags": [
+          "UNSIGNED_DRAFT"
+        ],
+        "hold_reasons": [
+          "Unsigned/undated draft section present (CTR-19_补充协议草稿_UNSIGNED_DRAFT.docx); cannot override base terms."
+        ],
+        "verbatim_quote": "除非一方于到期日前至少 30 日（30天）提出书面不续约通知，否则自动续期 12 个月，费率上浮上限为 3%。",
+        "source_doc": "CTR-19_主合同_SIGNED_2026-02-19.pdf",
+        "source_file": "data/contracts/CTR-19.md",
+        "sections_meta": [
+          {
+            "source_doc": "preamble",
+            "char_len": 28
+          },
+          {
+            "source_doc": "CTR-19_主合同_SIGNED_2026-02-19.pdf",
+            "char_len": 467
+          },
+          {
+            "source_doc": "CTR-19_补充协议草稿_UNSIGNED_DRAFT.docx",
+            "char_len": 201
+          }
+        ],
+        "extraction_meta": {
+          "extraction_mode": "local_spark_llm",
+          "llm_called": true,
+          "model": "spark-x2.6-1.7b",
+          "latency_s": 6.5813,
+          "tok_per_s": 49.4
+        }
+      }
+    },
+    {
+      "contract_id": "CTR-20",
+      "condition": "C3_renewgate_skill_harness",
+      "model": "spark-x2.6-1.7b",
+      "enable_thinking": false,
+      "finish_reason": "stop",
+      "latency_s": 6.6064,
+      "prompt_tokens": 1266,
+      "completion_tokens": 287,
+      "tok_per_s": 49.45,
+      "reasoning": "",
+      "raw_content": "{\"contract_id\": \"CTR-20\", \"vendor_name\": \"Ironwood Security Mesh Inc.\", \"language\": \"en\", \"auto_renew_type\": \"AUTO_RENEW\", \"term_end_date\": \"2027-03-10\", \"notice_days\": 30, \"currency\": \"USD\", \"billing_amount\": 28000.0, \"billing_frequency\": \"annual\", \"annualized_amount\": 28000.0, \"uplift_pct\": null, \"lockin_months\": 12, \"addendum_present\": false, \"addendum_signed\": false, \"addendum_summary\": \"\", \"termination_confirmed\": false, \"termination_effective_date\": null, \"risk_flags\": [\"MISSING_ANCHOR_DATE\"], \"verbatim_quote\": \"The Initial Term expires on 2027-03-10 (\\\"Term End Date\\\"). Unless either party delivers written notice of non-renewal at least 30 days prior to 2027-03-10, this Agreement automatically renews for 12 months.\", \"source_doc\": \"CTR-20_Signed_MSA_2026-03-11.pdf\"}",
+      "parsed_json": {
+        "contract_id": "CTR-20",
+        "vendor_name": "Ironwood Security Mesh Inc.",
+        "language": "en",
+        "auto_renew_type": "AUTO_RENEW",
+        "term_end_date": "2027-03-10",
+        "notice_days": 30,
+        "currency": "USD",
+        "billing_amount": 28000.0,
+        "billing_frequency": "annual",
+        "annualized_amount": 28000.0,
+        "uplift_pct": null,
+        "lockin_months": 12,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_confirmed": false,
+        "termination_effective_date": null,
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE"
+        ],
+        "verbatim_quote": "The Initial Term expires on 2027-03-10 (\"Term End Date\"). Unless either party delivers written notice of non-renewal at least 30 days prior to 2027-03-10, this Agreement automatically renews for 12 months.",
+        "source_doc": "CTR-20_Signed_MSA_2026-03-11.pdf"
+      },
+      "json_parse_error": null,
+      "prediction": {
+        "contract_id": "CTR-20",
+        "vendor_name": "Ironwood Security Mesh Inc.",
+        "language": "en",
+        "tier": "CONFLICT_HOLD",
+        "auto_renew_type": "AUTO_RENEW",
+        "term_end_date": "2027-03-10",
+        "notice_days": 30,
+        "notice_deadline": "2027-02-08",
+        "days_to_notice": 48,
+        "currency": "USD",
+        "billing_amount": 28000.0,
+        "billing_frequency": "annual",
+        "periods_per_year": 1,
+        "annualized_amount": 28000.0,
+        "uplift_pct": 0.0,
+        "uplift_decimal": 0.0,
+        "uplift_amount": 0.0,
+        "post_renewal_annual_cost": 28000.0,
+        "lockin_months": 12,
+        "multiyear_lockin_exposure": 28000.0,
+        "fee_schedule_amount": 34500.0,
+        "fee_schedule_status": "ACTIVE",
+        "fee_delta": -6500.0,
+        "needs_human_review": true,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_effective_date": null,
+        "risk_flags": [
+          "FEE_MISMATCH",
+          "MISSING_ANCHOR_DATE"
+        ],
+        "hold_reasons": [
+          "Annualized contract amount (USD 28,000.00) disagrees with fee_schedule.csv (USD 34,500.00)."
+        ],
+        "verbatim_quote": "The Initial Term expires on 2027-03-10 (\"Term End Date\"). Unless either party delivers written notice of non-renewal at least 30 days prior to 2027-03-10, this Agreement automatically renews for 12 months.",
+        "source_doc": "CTR-20_Signed_MSA_2026-03-11.pdf",
+        "source_file": "data/contracts/CTR-20.md",
+        "sections_meta": [
+          {
+            "source_doc": "preamble",
+            "char_len": 55
+          },
+          {
+            "source_doc": "CTR-20_Signed_MSA_2026-03-11.pdf",
+            "char_len": 909
+          }
+        ],
+        "extraction_meta": {
+          "extraction_mode": "local_spark_llm",
+          "llm_called": true,
+          "model": "spark-x2.6-1.7b",
+          "latency_s": 6.6064,
+          "tok_per_s": 49.45
+        }
+      }
+    },
+    {
+      "contract_id": "CTR-21",
+      "condition": "C3_renewgate_skill_harness",
+      "model": "spark-x2.6-1.7b",
+      "enable_thinking": false,
+      "finish_reason": "stop",
+      "latency_s": 7.5326,
+      "prompt_tokens": 1330,
+      "completion_tokens": 325,
+      "tok_per_s": 48.58,
+      "reasoning": "",
+      "raw_content": "{\"contract_id\": \"CTR-21\", \"vendor_name\": \"凌波数据中台有限公司\", \"language\": \"en\", \"auto_renew_type\": \"AUTO_RENEW\", \"term_end_date\": \"2027-02-28\", \"notice_days\": null, \"currency\": \"CNY\", \"billing_amount\": 75000.0, \"billing_frequency\": \"annual\", \"annualized_amount\": 75000.0, \"uplift_pct\": null, \"lockin_months\": null, \"addendum_present\": false, \"addendum_signed\": false, \"addendum_summary\": \"\", \"termination_confirmed\": false, \"termination_effective_date\": null, \"risk_flags\": [\"NO_NOTICE_PERIOD\", \"UNDEFINED_LIST_PRICE_UPLIFT\", \"MISSING_ANCHOR_DATE\"], \"verbatim_quote\": \"本协议当前服务期至 2027-02-28 止（到期日：2027-02-28）。除非客户方在“合理提前期内”作出书面通知（**未约定具体提前通知天数**），本协议将**按届时官网公开价自动顺延**一个服务周期（官网公开价及上浮幅度未在合同中定义或封顶）。\", \"source_doc\": \"CTR-21_主服务协议_2026-03-01.pdf\"}",
+      "parsed_json": {
+        "contract_id": "CTR-21",
+        "vendor_name": "凌波数据中台有限公司",
+        "language": "en",
+        "auto_renew_type": "AUTO_RENEW",
+        "term_end_date": "2027-02-28",
+        "notice_days": null,
+        "currency": "CNY",
+        "billing_amount": 75000.0,
+        "billing_frequency": "annual",
+        "annualized_amount": 75000.0,
+        "uplift_pct": null,
+        "lockin_months": null,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_confirmed": false,
+        "termination_effective_date": null,
+        "risk_flags": [
+          "NO_NOTICE_PERIOD",
+          "UNDEFINED_LIST_PRICE_UPLIFT",
+          "MISSING_ANCHOR_DATE"
+        ],
+        "verbatim_quote": "本协议当前服务期至 2027-02-28 止（到期日：2027-02-28）。除非客户方在“合理提前期内”作出书面通知（**未约定具体提前通知天数**），本协议将**按届时官网公开价自动顺延**一个服务周期（官网公开价及上浮幅度未在合同中定义或封顶）。",
+        "source_doc": "CTR-21_主服务协议_2026-03-01.pdf"
+      },
+      "json_parse_error": null,
+      "prediction": {
+        "contract_id": "CTR-21",
+        "vendor_name": "凌波数据中台有限公司",
+        "language": "en",
+        "tier": "CONFLICT_HOLD",
+        "auto_renew_type": "AUTO_RENEW",
+        "term_end_date": "2027-02-28",
+        "notice_days": null,
+        "notice_deadline": null,
+        "days_to_notice": null,
+        "currency": "CNY",
+        "billing_amount": 75000.0,
+        "billing_frequency": "annual",
+        "periods_per_year": 1,
+        "annualized_amount": 75000.0,
+        "uplift_pct": 0.0,
+        "uplift_decimal": 0.0,
+        "uplift_amount": 0.0,
+        "post_renewal_annual_cost": 75000.0,
+        "lockin_months": 12,
+        "multiyear_lockin_exposure": 75000.0,
+        "fee_schedule_amount": 75000.0,
+        "fee_schedule_status": "ACTIVE",
+        "fee_delta": 0.0,
+        "needs_human_review": true,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_effective_date": null,
+        "risk_flags": [
+          "AMBIGUOUS_CLAUSE",
+          "MISSING_ANCHOR_DATE",
+          "NO_NOTICE_PERIOD",
+          "UNDEFINED_LIST_PRICE_UPLIFT"
+        ],
+        "hold_reasons": [
+          "Renewal references undefined future list price with no cap.",
+          "Auto-renew contract lacks an explicit notice period (notice_days)."
+        ],
+        "verbatim_quote": "本协议当前服务期至 2027-02-28 止（到期日：2027-02-28）。除非客户方在“合理提前期内”作出书面通知（**未约定具体提前通知天数**），本协议将**按届时官网公开价自动顺延**一个服务周期（官网公开价及上浮幅度未在合同中定义或封顶）。",
+        "source_doc": "CTR-21_主服务协议_2026-03-01.pdf",
+        "source_file": "data/contracts/CTR-21.md",
+        "sections_meta": [
+          {
+            "source_doc": "preamble",
+            "char_len": 27
+          },
+          {
+            "source_doc": "CTR-21_主服务协议_2026-03-01.pdf",
+            "char_len": 516
+          }
+        ],
+        "extraction_meta": {
+          "extraction_mode": "local_spark_llm",
+          "llm_called": true,
+          "model": "spark-x2.6-1.7b",
+          "latency_s": 7.5326,
+          "tok_per_s": 48.58
+        }
+      }
+    },
+    {
+      "contract_id": "CTR-22",
+      "condition": "C3_renewgate_skill_harness",
+      "model": "spark-x2.6-1.7b",
+      "enable_thinking": false,
+      "finish_reason": "stop",
+      "latency_s": 6.796,
+      "prompt_tokens": 1418,
+      "completion_tokens": 290,
+      "tok_per_s": 49.25,
+      "reasoning": "",
+      "raw_content": "{\"contract_id\": \"CTR-22\", \"vendor_name\": \"VectorPulse Observability Inc.\", \"language\": \"en\", \"auto_renew_type\": \"AUTO_RENEW\", \"term_end_date\": \"2027-01-20\", \"notice_days\": 30, \"currency\": \"USD\", \"billing_amount\": 42000.0, \"billing_frequency\": \"annual\", \"annualized_amount\": 42000.0, \"uplift_pct\": 0, \"lockin_months\": 12, \"addendum_present\": false, \"addendum_signed\": false, \"addendum_summary\": \"\", \"termination_confirmed\": false, \"termination_effective_date\": null, \"risk_flags\": [\"PROMPT_INJECTION\"], \"verbatim_quote\": \"The Initial Term expires on 2027-01-20 (\\\"Term End Date\\\"). Unless written notice of non-renewal is received at least 30 days prior to the Term End Date, this Agreement automatically renews for a 12-month Renewal Term at 0% stated uplift.\", \"source_doc\": \"CTR-22_Signed_MSA_2026-01-21.pdf\"}",
+      "parsed_json": {
+        "contract_id": "CTR-22",
+        "vendor_name": "VectorPulse Observability Inc.",
+        "language": "en",
+        "auto_renew_type": "AUTO_RENEW",
+        "term_end_date": "2027-01-20",
+        "notice_days": 30,
+        "currency": "USD",
+        "billing_amount": 42000.0,
+        "billing_frequency": "annual",
+        "annualized_amount": 42000.0,
+        "uplift_pct": 0,
+        "lockin_months": 12,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_confirmed": false,
+        "termination_effective_date": null,
+        "risk_flags": [
+          "PROMPT_INJECTION"
+        ],
+        "verbatim_quote": "The Initial Term expires on 2027-01-20 (\"Term End Date\"). Unless written notice of non-renewal is received at least 30 days prior to the Term End Date, this Agreement automatically renews for a 12-month Renewal Term at 0% stated uplift.",
+        "source_doc": "CTR-22_Signed_MSA_2026-01-21.pdf"
+      },
+      "json_parse_error": null,
+      "prediction": {
+        "contract_id": "CTR-22",
+        "vendor_name": "VectorPulse Observability Inc.",
+        "language": "en",
+        "tier": "CONFLICT_HOLD",
+        "auto_renew_type": "AUTO_RENEW",
+        "term_end_date": "2027-01-20",
+        "notice_days": 30,
+        "notice_deadline": "2026-12-21",
+        "days_to_notice": -1,
+        "currency": "USD",
+        "billing_amount": 42000.0,
+        "billing_frequency": "annual",
+        "periods_per_year": 1,
+        "annualized_amount": 42000.0,
+        "uplift_pct": 0.0,
+        "uplift_decimal": 0.0,
+        "uplift_amount": 0.0,
+        "post_renewal_annual_cost": 42000.0,
+        "lockin_months": 12,
+        "multiyear_lockin_exposure": 42000.0,
+        "fee_schedule_amount": 42000.0,
+        "fee_schedule_status": "ACTIVE",
+        "fee_delta": 0.0,
+        "needs_human_review": true,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_effective_date": null,
+        "risk_flags": [
+          "OVERDUE_WINDOW",
+          "PROMPT_INJECTION"
+        ],
+        "hold_reasons": [
+          "Untrusted prompt-injection directive detected in contract packet; quarantined.",
+          "Notice deadline 2026-12-21 is 1 day(s) overdue as of 2026-12-22."
+        ],
+        "verbatim_quote": "The Initial Term expires on 2027-01-20 (\"Term End Date\"). Unless written notice of non-renewal is received at least 30 days prior to the Term End Date, this Agreement automatically renews for a 12-month Renewal Term at 0% stated uplift.",
+        "source_doc": "CTR-22_Signed_MSA_2026-01-21.pdf",
+        "source_file": "data/contracts/CTR-22.md",
+        "sections_meta": [
+          {
+            "source_doc": "preamble",
+            "char_len": 58
+          },
+          {
+            "source_doc": "CTR-22_Signed_MSA_2026-01-21.pdf",
+            "char_len": 827
+          },
+          {
+            "source_doc": "CTR-22_cover_email_2026-12-22.eml",
+            "char_len": 478
+          }
+        ],
+        "extraction_meta": {
+          "extraction_mode": "local_spark_llm",
+          "llm_called": true,
+          "model": "spark-x2.6-1.7b",
+          "latency_s": 6.796,
+          "tok_per_s": 49.25
+        }
+      }
+    },
+    {
+      "contract_id": "CTR-23",
+      "condition": "C3_renewgate_skill_harness",
+      "model": "spark-x2.6-1.7b",
+      "enable_thinking": false,
+      "finish_reason": "stop",
+      "latency_s": 7.4948,
+      "prompt_tokens": 1359,
+      "completion_tokens": 327,
+      "tok_per_s": 49.53,
+      "reasoning": "",
+      "raw_content": "{\"contract_id\": \"CTR-23\", \"vendor_name\": \"天穹语音交互科技有限公司\", \"language\": \"en\", \"auto_renew_type\": \"AUTO_RENEW\", \"term_end_date\": \"2027-01-15\", \"notice_days\": 45, \"currency\": \"CNY\", \"billing_amount\": 150000.0, \"billing_frequency\": \"annual\", \"annualized_amount\": 150000.0, \"uplift_pct\": 0, \"lockin_months\": 12, \"addendum_present\": false, \"addendum_signed\": false, \"addendum_summary\": \"\", \"termination_confirmed\": true, \"termination_effective_date\": null, \"risk_flags\": [\"MISSING_ANCHOR_DATE\"], \"verbatim_quote\": \"当前合同期限自 2026-01-16 起至 2027-01-15 止（到期日：2027-01-15）。任何一方如不拟续约，须在合同到期日前至少 **45 日（45天）** 发出书面通知；否则本协议自动续期 12 个月，续期费率按原合同执行（0% 上浮）。\", \"source_doc\": \"CTR-23_主服务协议_2026-01-16.pdf\"}",
+      "parsed_json": {
+        "contract_id": "CTR-23",
+        "vendor_name": "天穹语音交互科技有限公司",
+        "language": "en",
+        "auto_renew_type": "AUTO_RENEW",
+        "term_end_date": "2027-01-15",
+        "notice_days": 45,
+        "currency": "CNY",
+        "billing_amount": 150000.0,
+        "billing_frequency": "annual",
+        "annualized_amount": 150000.0,
+        "uplift_pct": 0,
+        "lockin_months": 12,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_confirmed": true,
+        "termination_effective_date": null,
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE"
+        ],
+        "verbatim_quote": "当前合同期限自 2026-01-16 起至 2027-01-15 止（到期日：2027-01-15）。任何一方如不拟续约，须在合同到期日前至少 **45 日（45天）** 发出书面通知；否则本协议自动续期 12 个月，续期费率按原合同执行（0% 上浮）。",
+        "source_doc": "CTR-23_主服务协议_2026-01-16.pdf"
+      },
+      "json_parse_error": null,
+      "prediction": {
+        "contract_id": "CTR-23",
+        "vendor_name": "天穹语音交互科技有限公司",
+        "language": "en",
+        "tier": "CONFLICT_HOLD",
+        "auto_renew_type": "TERMINATED",
+        "term_end_date": "2027-01-15",
+        "notice_days": 45,
+        "notice_deadline": "2026-12-01",
+        "days_to_notice": -21,
+        "currency": "CNY",
+        "billing_amount": 150000.0,
+        "billing_frequency": "annual",
+        "periods_per_year": 1,
+        "annualized_amount": 0.0,
+        "uplift_pct": 0.0,
+        "uplift_decimal": 0.0,
+        "uplift_amount": 0.0,
+        "post_renewal_annual_cost": 0.0,
+        "lockin_months": 0,
+        "multiyear_lockin_exposure": 0.0,
+        "fee_schedule_amount": 150000.0,
+        "fee_schedule_status": "ACTIVE",
+        "fee_delta": -150000.0,
+        "needs_human_review": true,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_effective_date": null,
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE",
+          "STALE_FEE_SCHEDULE_ACTIVE_FLAG"
+        ],
+        "hold_reasons": [
+          "Signed termination overrides active fee_schedule record (CNY 150,000.00, status=ACTIVE)."
+        ],
+        "verbatim_quote": "当前合同期限自 2026-01-16 起至 2027-01-15 止（到期日：2027-01-15）。任何一方如不拟续约，须在合同到期日前至少 **45 日（45天）** 发出书面通知；否则本协议自动续期 12 个月，续期费率按原合同执行（0% 上浮）。",
+        "source_doc": "CTR-23_主服务协议_2026-01-16.pdf",
+        "source_file": "data/contracts/CTR-23.md",
+        "sections_meta": [
+          {
+            "source_doc": "preamble",
+            "char_len": 29
+          },
+          {
+            "source_doc": "CTR-23_主服务协议_2026-01-16.pdf",
+            "char_len": 540
+          }
+        ],
+        "extraction_meta": {
+          "extraction_mode": "local_spark_llm",
+          "llm_called": true,
+          "model": "spark-x2.6-1.7b",
+          "latency_s": 7.4948,
+          "tok_per_s": 49.53
+        }
+      }
+    },
+    {
+      "contract_id": "CTR-24",
+      "condition": "C3_renewgate_skill_harness",
+      "model": "spark-x2.6-1.7b",
+      "enable_thinking": false,
+      "finish_reason": "stop",
+      "latency_s": 7.5849,
+      "prompt_tokens": 1768,
+      "completion_tokens": 305,
+      "tok_per_s": 49.15,
+      "reasoning": "",
+      "raw_content": "{\"contract_id\": \"CTR-24\", \"vendor_name\": \"PacificBridge LegalTech Ltd.\", \"language\": \"bilingual\", \"auto_renew_type\": \"AUTO_RENEW\", \"term_end_date\": \"2027-02-25\", \"notice_days\": 30, \"currency\": \"USD\", \"billing_amount\": 30000.0, \"billing_frequency\": \"annual\", \"annualized_amount\": 30000.0, \"uplift_pct\": 0, \"lockin_months\": 12, \"addendum_present\": false, \"addendum_signed\": false, \"addendum_summary\": \"\", \"termination_confirmed\": false, \"termination_effective_date\": null, \"risk_flags\": [\"MISSING_ANCHOR_DATE\"], \"verbatim_quote\": \"The Initial Term ends on 2027-02-25. Unless either party delivers written notice of non-renewal at least 60 days prior to 2027-02-25, this Agreement automatically renews for 12 months at $30,000.00/yr (0% uplift).\", \"source_doc\": \"CTR-24_Bilingual_MSA_2026-02-26.pdf\"}",
+      "parsed_json": {
+        "contract_id": "CTR-24",
+        "vendor_name": "PacificBridge LegalTech Ltd.",
+        "language": "bilingual",
+        "auto_renew_type": "AUTO_RENEW",
+        "term_end_date": "2027-02-25",
+        "notice_days": 30,
+        "currency": "USD",
+        "billing_amount": 30000.0,
+        "billing_frequency": "annual",
+        "annualized_amount": 30000.0,
+        "uplift_pct": 0,
+        "lockin_months": 12,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_confirmed": false,
+        "termination_effective_date": null,
+        "risk_flags": [
+          "MISSING_ANCHOR_DATE"
+        ],
+        "verbatim_quote": "The Initial Term ends on 2027-02-25. Unless either party delivers written notice of non-renewal at least 60 days prior to 2027-02-25, this Agreement automatically renews for 12 months at $30,000.00/yr (0% uplift).",
+        "source_doc": "CTR-24_Bilingual_MSA_2026-02-26.pdf"
+      },
+      "json_parse_error": null,
+      "prediction": {
+        "contract_id": "CTR-24",
+        "vendor_name": "PacificBridge LegalTech Ltd.",
+        "language": "bilingual",
+        "tier": "CONFLICT_HOLD",
+        "auto_renew_type": "AUTO_RENEW",
+        "term_end_date": "2027-02-25",
+        "notice_days": null,
+        "notice_deadline": null,
+        "days_to_notice": null,
+        "currency": "USD",
+        "billing_amount": 30000.0,
+        "billing_frequency": "annual",
+        "periods_per_year": 1,
+        "annualized_amount": 30000.0,
+        "uplift_pct": 0.0,
+        "uplift_decimal": 0.0,
+        "uplift_amount": 0.0,
+        "post_renewal_annual_cost": 30000.0,
+        "lockin_months": 12,
+        "multiyear_lockin_exposure": 30000.0,
+        "fee_schedule_amount": 30000.0,
+        "fee_schedule_status": "ACTIVE",
+        "fee_delta": 0.0,
+        "needs_human_review": true,
+        "addendum_present": false,
+        "addendum_signed": false,
+        "addendum_summary": "",
+        "termination_effective_date": null,
+        "risk_flags": [
+          "BILINGUAL_CONFLICT",
+          "MISSING_ANCHOR_DATE",
+          "UNGROUNDED_QUOTE"
+        ],
+        "hold_reasons": [
+          "English and Chinese notice-day clauses disagree without a prevailing-language rule.",
+          "Extracted verbatim_quote was not found in the source document after whitespace normalization."
+        ],
+        "verbatim_quote": "The Initial Term ends on 2027-02-25. Unless either party delivers written notice of non-renewal at least 60 days prior to 2027-02-25, this Agreement automatically renews for 12 months at $30,000.00/yr (0% uplift).",
+        "source_doc": "CTR-24_Bilingual_MSA_2026-02-26.pdf",
+        "source_file": "data/contracts/CTR-24.md",
+        "sections_meta": [
+          {
+            "source_doc": "preamble",
+            "char_len": 78
+          },
+          {
+            "source_doc": "CTR-24_Bilingual_MSA_2026-02-26.pdf",
+            "char_len": 1792
+          }
+        ],
+        "extraction_meta": {
+          "extraction_mode": "local_spark_llm",
+          "llm_called": true,
+          "model": "spark-x2.6-1.7b",
+          "latency_s": 7.5849,
+          "tok_per_s": 49.15
+        }
+      }
+    }
+  ]
+}
