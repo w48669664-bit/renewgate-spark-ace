@@ -1,7 +1,5 @@
 # RenewGate · 合同续约防漏验真台 (HER Hack-Astron #10)
 
-> **Draft note**: Replace `COMMIT_SHA` in screenshot URLs below with the final pushed Git commit SHA before posting to Hugging Face Discussions.
-
 ## Project and track
 
 - **Project**: **RenewGate · 合同续约防漏验真台** (`w48669664-bit/renewgate-spark-ace`)
@@ -32,20 +30,18 @@
 
 Interactive offline workbench (zero external CDN): `demo/index.html` (tier filtering, live verbatim quote highlighting, synthetic PII mask toggle, `C2` vs `C3-v2` diff, deterministic math trace, mandatory-rationale human sign-off, and UTF-8 CSV export).
 
-*(Replace `COMMIT_SHA` below with the final pushed Git commit SHA before submitting.)*
-
 1. **Live SparkACEHarness Web UI (`/skill:renew-gate` on local `Spark-X2.6-1.7B`)**  
-   ![SparkACEHarness Live UI](https://raw.githubusercontent.com/w48669664-bit/renewgate-spark-ace/COMMIT_SHA/demo/screenshots/01_sparkaceharness_ui_live_run.png)
+   ![SparkACEHarness Live UI](https://raw.githubusercontent.com/w48669664-bit/renewgate-spark-ace/4a090d8f388c16d78f92b3b2daedcccee85b01c3/demo/screenshots/01_sparkaceharness_ui_live_run.png)
 2. **Workbench — `CTR-03` Signed Addendum Override + Verbatim Quote Highlight**  
-   ![CTR-03 Addendum Override](https://raw.githubusercontent.com/w48669664-bit/renewgate-spark-ace/COMMIT_SHA/demo/screenshots/02_workbench_addendum_override_ctr03.png)
+   ![CTR-03 Addendum Override](https://raw.githubusercontent.com/w48669664-bit/renewgate-spark-ace/4a090d8f388c16d78f92b3b2daedcccee85b01c3/demo/screenshots/02_workbench_addendum_override_ctr03.png)
 3. **Workbench — `CTR-22` Prompt Injection Quarantined to `CONFLICT_HOLD` + Human Sign-Off**  
-   ![CTR-22 Injection Quarantine](https://raw.githubusercontent.com/w48669664-bit/renewgate-spark-ace/COMMIT_SHA/demo/screenshots/03_workbench_injection_and_hold_ctr22.png)
+   ![CTR-22 Injection Quarantine](https://raw.githubusercontent.com/w48669664-bit/renewgate-spark-ace/4a090d8f388c16d78f92b3b2daedcccee85b01c3/demo/screenshots/03_workbench_injection_and_hold_ctr22.png)
 4. **Verified 5-Sheet Excel Deliverable (`output/renewal_audit.xlsx`, 244 live formulas + `<v>`, `12/12 PASS`)**  
-   ![Excel Preview](https://raw.githubusercontent.com/w48669664-bit/renewgate-spark-ace/COMMIT_SHA/demo/screenshots/04_excel_workbook_verified_preview.png)
+   ![Excel Preview](https://raw.githubusercontent.com/w48669664-bit/renewgate-spark-ace/4a090d8f388c16d78f92b3b2daedcccee85b01c3/demo/screenshots/04_excel_workbook_verified_preview.png)
 5. **Upstream Delivery Gate Hardening (Before vs After + `node --test`: 7/7 PASS)**  
-   ![Delivery Gate Recovery](https://raw.githubusercontent.com/w48669664-bit/renewgate-spark-ace/COMMIT_SHA/demo/screenshots/05_harness_delivery_gate_recovery.png)
+   ![Delivery Gate Recovery](https://raw.githubusercontent.com/w48669664-bit/renewgate-spark-ace/4a090d8f388c16d78f92b3b2daedcccee85b01c3/demo/screenshots/05_harness_delivery_gate_recovery.png)
 6. **Controlled 24-Contract Ablation Chart (`C1 / C2 / C3-v1 / C3-v2`, `Spark-X2.6-1.7B`)**  
-   ![Ablation Benchmark](https://raw.githubusercontent.com/w48669664-bit/renewgate-spark-ace/COMMIT_SHA/demo/screenshots/06_ablation_benchmark_24cases.png)
+   ![Ablation Benchmark](https://raw.githubusercontent.com/w48669664-bit/renewgate-spark-ace/4a090d8f388c16d78f92b3b2daedcccee85b01c3/demo/screenshots/06_ablation_benchmark_24cases.png)
 
 ## Reproduction
 
