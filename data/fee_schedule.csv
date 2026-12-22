@@ -1,0 +1,25 @@
+contract_id,vendor_name,currency,billed_annual_amount,billing_frequency,billing_contact_email,account_status
+CTR-01,Northwind Telemetry Inc.,USD,24000,annual,billing@northwind.example.test,ACTIVE
+CTR-02,云帆数据科技有限公司,CNY,180000,annual,finance@yunfan.example.test,ACTIVE
+CTR-03,HarborGrid Analytics LLC,USD,21600,annual,contracts@harborgrid.example.test,ACTIVE
+CTR-04,锐石智算网络有限公司,CNY,120000,annual,billing@ruishi.example.test,ACTIVE
+CTR-05,RedCedar Vault Systems Corp.,USD,36000,annual,legal-notice@redcedar.example.test,ACTIVE
+CTR-06,CobaltStream API Ltd.,USD,19200,annual,renewals@cobaltstream.example.test,ACTIVE
+CTR-07,碧川协同软件有限公司,CNY,90000,annual,notice@bichuan.example.test,ACTIVE
+CTR-08,Meridian Compute Partners,USD,32000,annual,contracts@meridian-compute.example.test,ACTIVE
+CTR-09,青杉日志分析有限公司,CNY,60000,quarterly,billing@qingshan.example.test,ACTIVE
+CTR-10,SilverPine Docs Inc.,USD,14400,annual,renewals@silverpine.example.test,ACTIVE
+CTR-11,BrightSignal CRM Inc.,USD,22000,annual,legal@brightsignal.example.test,ACTIVE
+CTR-12,墨海视觉科技有限公司,CNY,45000,one_time,poc@mohai-vision.example.test,ACTIVE
+CTR-13,Oakridge Security Labs,USD,12000,annual,legal@oakridge-sec.example.test,ACTIVE
+CTR-14,澜沧智能检索有限公司,CNY,96000,annual,contracts@lancang-ai.example.test,ACTIVE
+CTR-15,ClearMetric BI Corp.,USD,15000,annual,terminations@clearmetric.example.test,ACTIVE
+CTR-16,星纬客服系统有限公司,CNY,0,annual,legal@xingwei-cs.example.test,TERMINATED
+CTR-17,GraniteOps Build Inc.,USD,0,annual,closed-accounts@graniteops.example.test,TERMINATED
+CTR-18,SummitFlow ERP Corp.,USD,27000,annual,delivery@summitflow.example.test,ACTIVE
+CTR-19,晨星财税云服务有限公司,CNY,110000,annual,legal@chenxing-tax.example.test,ACTIVE
+CTR-20,Ironwood Security Mesh Inc.,USD,34500,annual,accounts@ironwood-mesh.example.test,ACTIVE
+CTR-21,凌波数据中台有限公司,CNY,75000,annual,biz@lingbo-data.example.test,ACTIVE
+CTR-22,VectorPulse Observability Inc.,USD,42000,annual,legal@vectorpulse.example.test,ACTIVE
+CTR-23,天穹语音交互科技有限公司,CNY,150000,annual,legal@tianqiong-voice.example.test,ACTIVE
+CTR-24,PacificBridge LegalTech Ltd.,USD,30000,annual,ap-settlement@pacificbridge.example.test,ACTIVE

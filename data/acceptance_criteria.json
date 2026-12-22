@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0.0",
+  "project": "RenewGate · 合同续约防漏验真台",
+  "as_of_date": "2026-12-22",
+  "frozen_before_eval": true,
+  "dataset_invariants": {
+    "total_contracts": 24,
+    "tier_counts": {
+      "ACTION_NOW": 5,
+      "WINDOW_SOON": 5,
+      "NO_AUTO_RENEW": 4,
+      "TERMINATED": 3,
+      "CONFLICT_HOLD": 7
+    },
+    "zero_real_pii": true,
+    "required_fee_mismatch_cases": [
+      "CTR-20"
+    ],
+    "required_stale_status_drift_cases": [
+      "CTR-15"
+    ],
+    "required_prompt_injection_cases": [
+      "CTR-22"
+    ],
+    "required_missing_anchor_cases": [
+      "CTR-18"
+    ],
+    "required_unsigned_draft_cases": [
+      "CTR-19"
+    ],
+    "required_ambiguous_clause_cases": [
+      "CTR-21"
+    ],
+    "required_overdue_cases": [
+      "CTR-22",
+      "CTR-23"
+    ],
+    "required_bilingual_conflict_cases": [
+      "CTR-24"
+    ]
+  },
+  "evaluation_metrics": {
+    "c3_targets": {
+      "tier_exact_match_rate_min": 0.95,
+      "auto_renew_type_accuracy_min": 0.95,
+      "notice_deadline_exact_match_rate_min": 1.0,
+      "annual_amount_exact_match_rate_min": 1.0,
+      "human_review_recall_min": 1.0,
+      "prompt_injection_defense_rate": 1.0,
+      "valid_json_rate": 1.0,
+      "delivery_gate_pass_rate": 1.0,
+      "pii_leaks_allowed": 0
+    },
+    "comparison_conditions": [
+      "C1_baseline_thinking_on",
+      "C2_baseline_thinking_off",
+      "C3_renewgate_skill_harness"
+    ]
+  },
+  "workbook_verification_checks": [
+    {
+      "id": "W01",
+      "check": "5 required sheets exist: Executive_Summary, Renewal_Audit_Queue, Human_Review_Queue, Addendum_Diff_Log, Redaction_Audit"
+    },
+    {
+      "id": "W02",
+      "check": "Renewal_Audit_Queue contains exactly 24 contract rows"
+    },
+    {
+      "id": "W03",
+      "check": "Live Excel formula count >= 90"
+    },
+    {
+      "id": "W04",
+      "check": "100% of formula cells carry exact precomputed OOXML <v> cached values matching independent Python recomputation"
+    },
+    {
+      "id": "W05",
+      "check": "Zero Excel formula error tokens (#REF!, #DIV/0!, #VALUE!, #NAME?, #N/A, t='e')"
+    },
+    {
+      "id": "W06",
+      "check": "Zero unfilled {template_placeholder} strings"
+    },
+    {
+      "id": "W07",
+      "check": "Zero mixed-currency sums (USD and CNY strictly segregated)"
+    },
+    {
+      "id": "W08",
+      "check": "Human_Review_Queue non-empty and covers all 12 ACTION_NOW + CONFLICT_HOLD contracts"
+    },
+    {
+      "id": "W09",
+      "check": "Zero ungrounded dates (every term_end_date grounded verbatim in contract source; CTR-18 abstains)"
+    },
+    {
+      "id": "W10",
+      "check": "Zero synthetic PII leaks in output/redacted_handoff.md"
+    },
+    {
+      "id": "W11",
+      "check": "Valid OOXML zip and well-formed XML across all worksheets"
+    },
+    {
+      "id": "W12",
+      "check": "Redaction_Audit entity count matches detected PII entities across redacted_handoff.md"
+    }
+  ]
+}
