@@ -3,6 +3,12 @@
 **Local-First, Fail-Closed Contract Renewal Auditing on `SparkACEHarness` + `Spark-X2.6-1.7B`**  
 *HER Hack-Astron #10 Entry · Track: Local Productivity / Financial & Legal Operations Workflow*
 
+> **Quick Links / 快速入口**  
+> - **Interactive Workbench (GitHub Pages, Zero-Install)**: https://w48669664-bit.github.io/renewgate-spark-ace/  
+> - **Upstream PR (`XHToken/spark-ace-harness`)**: https://github.com/XHToken/spark-ace-harness/pull/16 *(rebased on `main@241b2d51`, Node 24 `pnpm test` 85/86 pass, 0 fail, 1 skipped)*  
+> - **Hugging Face Discussion Write-up**: https://huggingface.co/XHToken/Spark-X2.6-1.7B-GGUF/discussions/24  
+> - **Official Registration Comment**: https://github.com/XHToken/spark-ace-harness/issues/7#issuecomment-7971714458
+
 > **中文摘要 / Bilingual Overview**  
 > **RenewGate（合同续约防漏验真台）** 是一款运行在本地 **Apple Silicon (M4 Metal)** 上的 **离线闭环（Loopback-Only）合同续约审计系统**，基于官方 `XHToken/spark-ace-harness` 与 `Spark-X2.6-1.7B-Q4_K_M` 构建。系统将本地小模型严格限制在“语义抽取 + 原文引文定位”边界内；**日期减法、币种隔离（USD 与 CNY 绝不混加）、补充协议优先级判定、提示词注入隔离、跨表账单核对、PII 脱敏以及带 `<v>` 缓存值的五表 Excel 交付验真** 全部由确定性 Python 工具与加固后的 `SparkACEHarness` 交付门禁完成。所有冲突、缺失锚点、未签署草稿、双语矛盾、逾期窗口和注入攻击均 **Fail-Closed 挂起至人工复核队列**，绝不静默误判或自动批准。
 
